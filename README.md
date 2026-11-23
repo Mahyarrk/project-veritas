@@ -23,26 +23,32 @@ data and shows the exact expression that produced each verdict.
 
 ## How it works
 
+There is one pipeline. No embeddings, no vector store, no chat interface. A single
+OpenAI-compatible endpoint for extraction is the entire model dependency.
+
 ```
 paper (txt/docx) ──┐
-                   ├──► extract (LLM) ──► verify (battery) ──► report
-raw data (csv/xlsx)┘         │                   │
-                  every statistic        each statistic recomputed
-                  with its snippet,      from the data (pandas):
-                  validated & deduped    verdict + provenance
+                   ├──► extract (LLM) ──► gauntlet ──► verify (battery) ──► report
+raw data (csv/xlsx)┘         │               │              │
+                    every statistic     discarded with  each statistic recomputed
+                    with its snippet    a reason        from the data (pandas):
+                                                        verdict + provenance
 ```
 
 1. **Extract.** An LLM (whatever your endpoint serves; configured in
    `config.yaml`) reads the paper in chunks and proposes every statistic: value,
    kind (mean/std/count/p/r/other), table, and the exact snippet containing it. A
    deterministic gauntlet then checks each proposal: the snippet must really occur
-   in the paper, the digits must appear in that snippet, kinds must come from a
-   fixed vocabulary, duplicates are dropped. The LLM proposes; it never verifies.
+   in the paper, the value's digits must appear in that snippet, kinds must come
+   from a fixed vocabulary, and duplicates across overlapping chunks are merged.
+   The LLM proposes; it never verifies. Anything that fails a check is discarded
+   with the reason recorded, never silently dropped.
 2. **Verify.** No LLM in this step. A battery recomputes what the data can
    produce: every mean, SD, min, max, median, and count, overall and per
-   subgroup. Each published statistic is compared against the battery at a strict
-   ±0.01 absolute tolerance (justified by a tolerance sweep, below), with
-   semantic de-duplication so each match stays unique.
+   subgroup, which comes to 2,773 candidate statistics for the 42-patient cohort.
+   Each published statistic is compared against the battery at a strict ±0.01
+   absolute tolerance (justified by a tolerance sweep, below), with semantic
+   de-duplication so each match stays unique.
 3. **Verdicts with provenance.** Every result carries the exact pandas expression
    that produced the number:
 
@@ -70,16 +76,62 @@ from a prior hand analysis:
 in a REM-vs-NREM context) is documented but out of scope: value verification
 checks numbers, not test choices.
 
-The tolerance was chosen empirically. A sweep from ±0.001 to ±0.05 shows matches
-peaking at ±0.01, with zero false matches of the known errors at every tolerance.
-Wider tolerances lose matches rather than gain them: more published values fall
-inside the window, so more of them become ties and are withheld as collisions
-instead of being credited.
+The tolerance was chosen empirically. A sweep from ±0.001 to ±0.05 puts the
+coverage peak at ±0.01, with zero false matches of the known errors at any
+tolerance. Wider tolerances lose matches rather than gain them: more published
+values fall inside the window, so more of them become ties and are withheld as
+collisions instead of being credited.
 
 ![tolerance sweep](docs/validation_tolerance_sweep.png)
 
-**Run summary** on the committed extraction artifact (233 statistics from the
-23k-character thesis):
+## The subgroup-SD correction, and which numbers predate it
+
+This needs saying before any of the tables, because it decides which of them you
+can compare to each other.
+
+An earlier version of the battery had a dead guard that was always false, so
+subgroup **means** and **counts** were built but subgroup **standard deviations
+were never computed at all**. In that state the auditor compared published
+subgroup SDs against a battery that could not contain them and reported them as
+NO MATCH. On the 233-statistic gemma artifact that was 43 standard deviations
+scored against data that did contain the values. It was a false-mismatch
+generator, and it is the reason the first published match counts came out low.
+
+After the fix, on that same artifact, the same 43 SDs drop to 5 NO MATCH and
+overall MATCH rises from 59 to 77 (NO MATCH 56 to 18). Both known thesis errors
+stayed flagged at every tolerance. Recall recovered; nothing was unmasked.
+
+Now the part that matters for reading the model table: the figures of **80
+verified for gemma-4-31b and 70 for ling-3.0-flash** were produced under that
+broken battery. Neither model's extraction caused them. Both extracted subgroup
+SDs correctly and every one passed the gauntlet (61 and 57 SD entries
+respectively), so the models were supplying values the battery had no place to
+put. Those two numbers are historical and understate what the current code finds.
+On the fixed battery the same two committed artifacts give 109 and 100.
+
+## Run summary
+
+Two extractions are committed. Both are audited by the current code.
+
+**`cx/gpt-6-luna`, full paper, 36 of 36 chunks, no truncated chunk, 18 minutes**,
+in `runs/extracted/extracted_luna_full.json` and `runs/audits/audit_luna_full.json`.
+This is the primary run and the one to quote:
+
+| Verdict | n | Meaning |
+|---|---|---|
+| MATCH | 124 | Recomputed from data, expression shown |
+| MATCH (tie-break: overall) | 11 | Tied with a subgroup coincidence; overall statistic won |
+| MATCH (restatement) | 78 | The paper restates a verified number in prose |
+| NO MATCH | 52 | No data-supported value (includes the 2 known errors) |
+| COLLISION | 39 | Genuine ties, resolved by the user via dropdown |
+| UNCHECKABLE | 182 | p-values, correlations, percentages, outside the battery's scope |
+
+486 statistics extracted, all 486 validated, none discarded. 213 verified against
+the data. Both known errors flagged.
+
+**`gemma-4-31b`, full paper, 4.3 minutes, no coverage gaps**, 233 statistics, in
+`runs/extracted/extracted_gemma31_full.json`. This is the artifact
+`validate_case.py` audits, because it is small enough to re-run quickly:
 
 | Verdict | n | Meaning |
 |---|---|---|
@@ -90,54 +142,50 @@ instead of being credited.
 | COLLISION | 18 | Genuine ties, resolved by the user via dropdown |
 | UNCHECKABLE | 88 | p-values, r coefficients, outside the battery's scope |
 
-**Full-paper run** with `cx/gpt-6-luna` over all 36 chunks: 486 statistics
-extracted, all 486 validated, no discarded proposals and no truncated chunks.
-213 of them verified (124 MATCH, 78 restatement, 11 tie-break), 52 NO MATCH, 39
-collisions, 182 uncheckable. Both known errors flagged.
+Those 233 figures are post-fix, and the committed `runs/audits/audit_gemma31_full.json`
+is the current battery replayed against the committed extraction, so the file and
+this table agree. The pre-fix counts were 59 MATCH and 56 NO MATCH; if you see
+those numbers anywhere, the artifact predates the SD fix.
 
-Subgroup standard deviations are computed and matched. An earlier version never
-built that part of the battery: a dead guard meant only subgroup *means* and
-*counts* existed, so 43 standard deviations were reported as NO MATCH against
-data that did contain them. Fixing it moved MATCH from 59 to 77 and NO MATCH from
-56 to 18, and both known thesis errors stayed flagged. Recall recovered, nothing
-was unmasked.
-
-Full methodology and per-model results: [`docs/`](docs/).
+Full methodology and per-run reports: [`docs/`](docs/).
 
 ## Model choice
 
-Four extraction models were compared on an identical protocol
-([10-chunk A/B](docs/model_ab_10chunk.md), then full-paper runs).
+Two extraction models were compared on an identical protocol, then both were run
+over the full paper.
 
-**10-chunk A/B** (chunks 0 to 9, identical pipeline and audit):
+**10-chunk A/B** (chunks 0 to 9, identical pipeline and audit). These audits
+predate both the restatement classification and the subgroup-SD fix, so their
+verdict columns are not comparable to the tables above:
 
 | Model | Time (s) | Stats | MATCH | NO MATCH | COLLISION | UNCHECKABLE |
 |---|---|---|---|---|---|---|
-| GLM-4.7-flash (reasoning) | 461 | 26 | 6 | 14 | 3 | 3 |
-| nemotron-3-super | 177 | 25 | 4 | 10 | 0 | 11 |
 | gemma4:31b | 23 | 23 | 6 | 10 | 3 | 4 |
 | ling-3.0-flash | 63 | 31 | 6 | 14 | 3 | 8 |
 
-gemma-4-31b was 20 times faster than GLM and 7.7 times faster than nemotron, and
-all four put every proposed statistic through the validation gauntlet. The audit
-even caught GLM emitting an age range ("20-65") as one malformed statistic, which
-nemotron and gemma both split correctly.
+gemma-4-31b was about three times faster than ling on this section and produced
+the tighter extraction. ling's higher yield is partly over-extraction: roughly six
+of its finds are AASM scoring definitions (apnea at 90% or more over 10 s,
+hypopnea at 30% or more over 3 s), which are methodology constants rather than
+cohort statistics. Both models put every proposed statistic through the gauntlet
+with zero discard noise.
 
-**Full-paper runs** (all 36 chunks):
+**Full-paper runs** (all 36 chunks), audited by the current code:
 
-| Model | Full-paper extraction | Verified matches |
+| Model | Extraction | Verified under the fixed battery |
 |---|---|---|
-| ling-3.0-flash | 6.5 min, 234 stats | 70 |
-| gemma-4-31b | 4.3 min, 233 stats, no gaps | 80 |
+| gemma-4-31b | 4.3 min, 233 stats, no gaps | 109 |
+| ling-3.0-flash | 6.5 min, 234 stats | 100 |
 | cx/gpt-6-luna | 18 min, 486 stats, no gaps | 213 |
 
-The gemma and ling runs predate the subgroup-SD fix, so their match counts come
-from the old battery. Quote the Luna row or re-run them yourself. GLM stalled at
-seven hours and nemotron never completed a full paper, so neither has a row here.
+Luna extracts roughly twice as many statistics as the other two, which is why 213
+of its values verify against the data rather than about 100, and why it is the
+default in `config.yaml` despite the cost in time.
 
-Nine statistics were found identically by all four of the models compared in the
-A/B. The verdicts are model-independent: the verifier is deterministic, the
-extractor only proposes.
+Twelve numeric values appear identically in both the gemma and ling extractions,
+covering the cohort core: the age bounds, the exclusion-criteria counts, and the
+headline p-value. The verdicts are model-independent, because the verifier is
+deterministic and the extractor only proposes.
 
 ## Features
 
@@ -166,8 +214,17 @@ uv sync
 uv run streamlit run gui.py
 ```
 
-Set the base URL, API key and model on the first screen. Then upload a paper and
-its dataset and press Run.
+Set the base URL, API key and model on the first screen. That is the only endpoint
+the tool asks for. There is no embedding model to configure, because nothing in
+the pipeline embeds anything. Then upload a paper and its dataset and press Run.
+
+To reach the interface from another machine on your LAN, bind it explicitly:
+
+```bash
+uv run streamlit run gui.py --server.address 0.0.0.0 --server.port 8501
+```
+
+Streamlit serves no authentication. Keep that on a trusted network only.
 
 The validation case needs the thesis dataset, which is not in the repo (see
 limitation 5):
@@ -191,9 +248,9 @@ the key as `VERITAS_EXTRACT_KEY`; `VERITAS_EXTRACT_URL` and
    data's cohorts, or selective reporting.
 3. **Recall is unmeasured.** Every MATCH shows the expression that produced it,
    but there is no gold-standard set of every statistic in the thesis, so how much
-   of each paper actually gets checked is unknown. In the committed artifact, 88
-   of 233 extracted values are uncheckable by construction. Coverage is a lower
-   bound, not a measurement.
+   of each paper actually gets checked is unknown. In the luna run, 182 of 486
+   extracted values are uncheckable by construction. Coverage is a lower bound,
+   not a measurement.
 4. **The data must be the included cohort.** If the paper excluded participants,
    the file must contain only the included cases. Auditing unfiltered data
    produces false mismatches; I saw exactly that before fixing the input.
@@ -209,7 +266,14 @@ the key as `VERITAS_EXTRACT_KEY`; `VERITAS_EXTRACT_URL` and
    proposals (one model emitted "20-65" as a single minimum; rejected) and a
    token-limited chunk is flagged rather than silently dropped, but a statistic
    the model never proposed is invisible to every later stage.
-7. **Collisions still occur in constant columns.** Boolean-like clinical columns
+7. **The digit gate compares digit strings, not numbers.** The gauntlet strips
+   every non-digit character before testing whether a value appears in its
+   snippet, so a mistyped `5.992` passes against a snippet saying `59.92`, and two
+   adjacent numbers can supply digits that no single number contains. The fix is
+   to tokenise the numbers in the snippet and compare parsed decimals, which is a
+   small change and the highest-value one left. Until then, read the gauntlet as
+   catching invented values, not as catching re-punctuated ones.
+8. **Collisions still occur in constant columns.** Boolean-like clinical columns
    whose values never vary produce statistics that tie each other endlessly. They
    are excluded from the numeric battery, but they can still be assigned as
    prevalences and then tie. Expect a handful of uninformative collisions on any
@@ -229,7 +293,8 @@ gui.py            Streamlit UI, the only interface
 validate_case.py  validation against known thesis errors + tolerance sweep
 config.yaml       model settings, tolerance, paths
 docs/             model benchmarks, validation protocols, technical reports
-runs/             committed run artifacts: extraction outputs, audit reports
+runs/extracted/   committed extraction artifacts, one per model
+runs/audits/      audit reports, one per extraction
 scripts/          utility scripts (validation chart generator)
 sources/          thesis text (CC BY 4.0); the dataset is not committed
 ```

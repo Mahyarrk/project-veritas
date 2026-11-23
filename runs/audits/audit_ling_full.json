@@ -1,724 +1,26 @@
 {
   "disclaimer": "DISCLAIMERS:\n  1. Each COLUMN is assumed to hold the values of one variable (one column = sex, another = weight). Transposed data (variables in rows) produces wrong verdicts.\n  2. If the paper excluded participants, the data file must contain ONLY the included cases — auditing unfiltered data produces false mismatches.\n  3. Boolean/yes-no coded columns cannot be auto-verified and are assigned manually when prompted. Such statistics (prevalences, symptom rates) are often a paper's most important findings.",
   "summary": {
-    "match": 50,
+    "match": 74,
+    "match_restatement": 21,
+    "match_tiebreak": 5,
     "match_human_labeled": 0,
-    "no_match": 62,
+    "no_match": 25,
+    "collision": 16,
+    "uncheckable": 93,
     "skipped": 0,
-    "other": 122,
-    "total": 234
+    "tolerance": 0.01,
+    "total": 234,
+    "by_verdict": {
+      "NO MATCH IN BATTERY": 25,
+      "MATCH": 74,
+      "UNCHECKABLE (kind=other)": 93,
+      "MATCH (restatement)": 21,
+      "UNRESOLVED COLLISION": 16,
+      "MATCH (tie-break: overall)": 5
+    }
   },
   "results": [
-    {
-      "table": "Sleep Statistics",
-      "row": "Total Sleep Time (minutes)",
-      "column": "Group 1",
-      "value": "362.04",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of tst_min where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'tst_min'].mean()",
-          "battery_value": 362.04375
-        }
-      ]
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "Total Sleep Time (minutes)",
-      "column": "Group 2",
-      "value": "380.36",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of tst_min where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'tst_min'].mean()",
-          "battery_value": 380.36
-        }
-      ]
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "REM Sleep (% of TST)",
-      "column": "Group 1",
-      "value": "11.23",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "REM Sleep (% of TST)",
-      "column": "Group 2",
-      "value": "10.62",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "NREM Sleep (% of TST)",
-      "column": "Group 1",
-      "value": "69.24",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "NREM Sleep (% of TST)",
-      "column": "Group 2",
-      "value": "71.87",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "Subjective Sleep Efficiency (%)",
-      "column": "Group 1",
-      "value": "77.48",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of sleep_efficiency_pct where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'sleep_efficiency_pct'].mean()",
-          "battery_value": 77.4875
-        }
-      ]
-    },
-    {
-      "table": "Sleep Statistics",
-      "row": "Subjective Sleep Efficiency (%)",
-      "column": "Group 2",
-      "value": "79.54",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of sleep_efficiency_pct where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'sleep_efficiency_pct'].mean()",
-          "battery_value": 79.54
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "Arousal Index (events/hr)",
-      "column": "Group 1",
-      "value": "19.12",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of arousal_index",
-          "computed_from": "df['arousal_index'].mean()",
-          "battery_value": 19.121428571428574
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "Arousal Index (events/hr)",
-      "column": "Group 2",
-      "value": "14.41",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of arousal_index where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].mean()",
-          "battery_value": 14.41875
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "Arousal Index (events/hr)",
-      "column": "Group 3",
-      "value": "34.17",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of arousal_index where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].mean()",
-          "battery_value": 34.17
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "PLMS Index (events/hr)",
-      "column": "Group 1",
-      "value": "1.72",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "PLMS Index (events/hr)",
-      "column": "Group 2",
-      "value": "2.14",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of plms_index where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'plms_index'].mean()",
-          "battery_value": 2.1468749999999996
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "PLMS Index (events/hr)",
-      "column": "Group 3",
-      "value": "0.36",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of plms_index where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'plms_index'].mean()",
-          "battery_value": 0.36
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "REM-AHI (events/hr)",
-      "column": "Group 1",
-      "value": "59.92",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "REM-AHI (events/hr)",
-      "column": "Group 2",
-      "value": "52.27",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ahi_rem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_rem'].mean()",
-          "battery_value": 52.278124999999996
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "REM-AHI (events/hr)",
-      "column": "Group 3",
-      "value": "63.39",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ahi_rem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'ahi_rem'].mean()",
-          "battery_value": 63.39000000000001
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "NREM-AHI (events/hr)",
-      "column": "Group 1",
-      "value": "53.61",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ahi_nonrem",
-          "computed_from": "df['ahi_nonrem'].mean()",
-          "battery_value": 53.61428571428571
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "NREM-AHI (events/hr)",
-      "column": "Group 2",
-      "value": "50.9",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ahi_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_nonrem'].mean()",
-          "battery_value": 50.900000000000006
-        }
-      ]
-    },
-    {
-      "table": "Sleep Study Results Table",
-      "row": "NREM-AHI (events/hr)",
-      "column": "Group 3",
-      "value": "62.3",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Obstructive Apneas in REM (n)",
-      "column": "Group 1",
-      "value": "21.95",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of obstructive_apnea_rem",
-          "computed_from": "df['obstructive_apnea_rem'].mean()",
-          "battery_value": 21.952380952380953
-        }
-      ]
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Obstructive Apneas in REM (n)",
-      "column": "Group 2",
-      "value": "21.0",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Obstructive Apneas in REM (n)",
-      "column": "Group 3",
-      "value": "25.0",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Central Apneas in REM (n)",
-      "column": "Group 1",
-      "value": "1.29",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of central_apnea_rem",
-          "computed_from": "df['central_apnea_rem'].mean()",
-          "battery_value": 1.2857142857142858
-        }
-      ]
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Central Apneas in REM (n)",
-      "column": "Group 2",
-      "value": "1.0",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Central Apneas in REM (n)",
-      "column": "Group 3",
-      "value": "2.2",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of central_apnea_rem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].mean()",
-          "battery_value": 2.2
-        }
-      ]
-    },
-    {
-      "table": "Table (Apneas in REM)",
-      "row": "Mixed Apneas in REM (n)",
-      "column": "Group 1",
-      "value": "1.98",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_rem",
-          "computed_from": "df['mixed_apnea_rem'].mean()",
-          "battery_value": 1.9761904761904763
-        }
-      ]
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Unlabeled row (first data row)",
-      "column": "Column 1",
-      "value": "1.29",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of central_apnea_rem",
-          "computed_from": "df['central_apnea_rem'].mean()",
-          "battery_value": 1.2857142857142858
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Unlabeled row (first data row)",
-      "column": "Column 2",
-      "value": "1.0",
-      "verdict": "UNRESOLVED COLLISION"
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Unlabeled row (first data row)",
-      "column": "Column 3",
-      "value": "2.2",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of central_apnea_rem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].mean()",
-          "battery_value": 2.2
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Mixed Apneas in REM (n)",
-      "column": "Column 1",
-      "value": "1.98",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_rem",
-          "computed_from": "df['mixed_apnea_rem'].mean()",
-          "battery_value": 1.9761904761904763
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Mixed Apneas in REM (n)",
-      "column": "Column 2",
-      "value": "0.53",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_rem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_rem'].mean()",
-          "battery_value": 0.53125
-        }
-      ]
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Mixed Apneas in REM (n)",
-      "column": "Column 3",
-      "value": "6.6",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_rem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_rem'].mean()",
-          "battery_value": 6.6
-        }
-      ]
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Obstructive Apneas in NREM (n)",
-      "column": "Column 1",
-      "value": "146.33",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of obstructive_apnea_nonrem",
-          "computed_from": "df['obstructive_apnea_nonrem'].mean()",
-          "battery_value": 146.33333333333334
-        }
-      ]
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Obstructive Apneas in NREM (n)",
-      "column": "Column 2",
-      "value": "123.31",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of obstructive_apnea_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'obstructive_apnea_nonrem'].mean()",
-          "battery_value": 123.3125
-        }
-      ]
-    },
-    {
-      "table": "Table (Apnea Metrics)",
-      "row": "Obstructive Apneas in NREM (n)",
-      "column": "Column 3",
-      "value": "220.0",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of obstructive_apnea_nonrem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'obstructive_apnea_nonrem'].mean()",
-          "battery_value": 220.0
-        }
-      ]
-    },
-    {
-      "table": "Mixed Apneas in NREM (n)",
-      "row": "Mixed Apneas in NREM (n)",
-      "column": "col_1",
-      "value": "8.4",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem",
-          "computed_from": "df['mixed_apnea_nonrem'].mean()",
-          "battery_value": 8.404761904761905
-        }
-      ]
-    },
-    {
-      "table": "Mixed Apneas in NREM (n)",
-      "row": "Mixed Apneas in NREM (n)",
-      "column": "col_2",
-      "value": "2.81",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 2.8125
-        }
-      ]
-    },
-    {
-      "table": "Mixed Apneas in NREM (n)",
-      "row": "Mixed Apneas in NREM (n)",
-      "column": "col_3",
-      "value": "26.3",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 26.3
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in REM)",
-      "row": "Hypopneas in REM (n)",
-      "column": "Group 1",
-      "value": "20.0",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_rem",
-          "computed_from": "df['hypopnea_rem'].mean()",
-          "battery_value": 20.0
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in REM)",
-      "row": "Hypopneas in REM (n)",
-      "column": "Group 2",
-      "value": "20.5",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_rem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'hypopnea_rem'].mean()",
-          "battery_value": 20.5
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in REM)",
-      "row": "Hypopneas in REM (n)",
-      "column": "Group 3",
-      "value": "18.4",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_rem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_rem'].mean()",
-          "battery_value": 18.4
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in NREM)",
-      "row": "Hypopneas in NREM (n)",
-      "column": "Group 1",
-      "value": "118.21",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_nonrem",
-          "computed_from": "df['hypopnea_nonrem'].mean()",
-          "battery_value": 118.21428571428571
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in NREM)",
-      "row": "Hypopneas in NREM (n)",
-      "column": "Group 2",
-      "value": "123.34",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'hypopnea_nonrem'].mean()",
-          "battery_value": 123.34375
-        }
-      ]
-    },
-    {
-      "table": "Table (Hypopneas in NREM)",
-      "row": "Hypopneas in NREM (n)",
-      "column": "Group 3",
-      "value": "101.8",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of hypopnea_nonrem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_nonrem'].mean()",
-          "battery_value": 101.8
-        }
-      ]
-    },
-    {
-      "table": "Key Findings from Sex-Stratified Comparisons",
-      "row": "Arousal Index",
-      "column": "Females",
-      "value": "34.17",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of arousal_index where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].mean()",
-          "battery_value": 34.17
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Key Findings from Sex-Stratified Comparisons",
-      "row": "Arousal Index",
-      "column": "Males",
-      "value": "14.41",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of arousal_index where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].mean()",
-          "battery_value": 14.41875
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Key Findings from Sex-Stratified Comparisons",
-      "row": "NREM Mixed Apneas",
-      "column": "Females",
-      "value": "26.3",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 26.3
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Key Findings from Sex-Stratified Comparisons",
-      "row": "NREM Mixed Apneas",
-      "column": "Males",
-      "value": "2.81",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 2.8125
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "ESS Score Table",
-      "row": "ESS Score",
-      "column": "Male",
-      "value": "9.12",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ess_total where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'ess_total'].mean()",
-          "battery_value": 9.125
-        }
-      ]
-    },
-    {
-      "table": "ESS Score Table",
-      "row": "ESS Score",
-      "column": "Female",
-      "value": "12.2",
-      "verdict": "MATCH",
-      "matches": [
-        {
-          "item": "mean of ess_total where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'ess_total'].mean()",
-          "battery_value": 12.2
-        }
-      ]
-    },
-    {
-      "table": "bgroup (One-Sample t-test)",
-      "row": "NREM-AHI",
-      "column": "Mean",
-      "value": "64.26",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Results",
-      "row": "Apnea-Hypopnea Index",
-      "column": "REM sleep",
-      "value": "59.92",
-      "verdict": "NO MATCH IN BATTERY"
-    },
-    {
-      "table": "Results",
-      "row": "Apnea-Hypopnea Index",
-      "column": "NREM sleep",
-      "value": "53.61",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of ahi_nonrem",
-          "computed_from": "df['ahi_nonrem'].mean()",
-          "battery_value": 53.61428571428571
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Results",
-      "row": "Mixed apneas during NREM sleep",
-      "column": "females",
-      "value": "26.3",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=2",
-          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 26.3
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Results",
-      "row": "Mixed apneas during NREM sleep",
-      "column": "males",
-      "value": "2.81",
-      "verdict": "MATCH (restatement)",
-      "matches": [
-        {
-          "item": "mean of mixed_apnea_nonrem where sex=1",
-          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
-          "battery_value": 2.8125
-        }
-      ],
-      "note": "duplicate publication of an already-verified statistic (different label, same number)"
-    },
-    {
-      "table": "Results (Obesity subgroup)",
-      "row": "REM-AHI",
-      "column": "obesity (BMI ≥ 30 kg/m²)",
-      "value": "66.22",
-      "verdict": "NO MATCH IN BATTERY"
-    },
     {
       "table": "Methods",
       "row": "adult patients",
@@ -922,21 +224,102 @@
       "row": "Active seizure disorder / Convulsions",
       "column": "n",
       "value": "1",
-      "verdict": "UNRESOLVED COLLISION"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "count of sleep_talking=2 (1 rows)",
+          "computed_from": "(df['sleep_talking']==np.int64(2)).sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of referral_reason=screen sleep disordered breathing (1 rows)",
+          "computed_from": "(df['referral_reason']=='screen sleep disordered breathing').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=3+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='3+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=2+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='2+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=4 (1 rows)",
+          "computed_from": "(df['mallampati_score']=='4').sum()",
+          "battery_value": 1.0
+        }
+      ]
     },
     {
       "table": "Text",
       "row": "Isolated primary snoring",
       "column": "n",
       "value": "1",
-      "verdict": "UNRESOLVED COLLISION"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "count of sleep_talking=2 (1 rows)",
+          "computed_from": "(df['sleep_talking']==np.int64(2)).sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of referral_reason=screen sleep disordered breathing (1 rows)",
+          "computed_from": "(df['referral_reason']=='screen sleep disordered breathing').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=3+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='3+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=2+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='2+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=4 (1 rows)",
+          "computed_from": "(df['mallampati_score']=='4').sum()",
+          "battery_value": 1.0
+        }
+      ]
     },
     {
       "table": "Text",
       "row": "Parasomnia",
       "column": "n",
       "value": "1",
-      "verdict": "UNRESOLVED COLLISION"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "count of sleep_talking=2 (1 rows)",
+          "computed_from": "(df['sleep_talking']==np.int64(2)).sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of referral_reason=screen sleep disordered breathing (1 rows)",
+          "computed_from": "(df['referral_reason']=='screen sleep disordered breathing').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=3+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='3+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=2+ (1 rows)",
+          "computed_from": "(df['mallampati_score']=='2+').sum()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "count of mallampati_score=4 (1 rows)",
+          "computed_from": "(df['mallampati_score']=='4').sum()",
+          "battery_value": 1.0
+        }
+      ]
     },
     {
       "table": "Text",
@@ -1142,15 +525,57 @@
       "table": "Sleep Statistics",
       "row": "Total Sleep Time (minutes)",
       "column": "Group 1",
+      "value": "362.04",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of tst_min where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'tst_min'].mean()",
+          "battery_value": 362.04375
+        }
+      ]
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "Total Sleep Time (minutes)",
+      "column": "Group 1",
       "value": "74.34",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of tst_min where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'tst_min'].std()",
+          "battery_value": 74.34675920871541
+        }
+      ]
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "Total Sleep Time (minutes)",
+      "column": "Group 2",
+      "value": "380.36",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of tst_min where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'tst_min'].mean()",
+          "battery_value": 380.36
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
       "row": "Total Sleep Time (minutes)",
       "column": "Group 2",
       "value": "51.55",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of tst_min where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'tst_min'].std()",
+          "battery_value": 51.55562691565944
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
@@ -1163,7 +588,28 @@
       "table": "Sleep Statistics",
       "row": "REM Sleep (% of TST)",
       "column": "Group 1",
+      "value": "11.23",
+      "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "REM Sleep (% of TST)",
+      "column": "Group 1",
       "value": "7.72",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of sleep_efficiency_pct where referral_reason=screen sleep disordered breathing plmd",
+          "computed_from": "df.loc[df['referral_reason']=='screen sleep disordered breathing plmd', 'sleep_efficiency_pct'].std()",
+          "battery_value": 7.717426168527086
+        }
+      ]
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "REM Sleep (% of TST)",
+      "column": "Group 2",
+      "value": "10.62",
       "verdict": "NO MATCH IN BATTERY"
     },
     {
@@ -1171,7 +617,14 @@
       "row": "REM Sleep (% of TST)",
       "column": "Group 2",
       "value": "5.03",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ess_total where poor_concentration=1",
+          "computed_from": "df.loc[df['poor_concentration']==np.int64(1), 'ess_total'].std()",
+          "battery_value": 5.032697321322069
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
@@ -1184,6 +637,13 @@
       "table": "Sleep Statistics",
       "row": "NREM Sleep (% of TST)",
       "column": "Group 1",
+      "value": "69.24",
+      "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "NREM Sleep (% of TST)",
+      "column": "Group 1",
       "value": "9.74",
       "verdict": "NO MATCH IN BATTERY"
     },
@@ -1191,8 +651,27 @@
       "table": "Sleep Statistics",
       "row": "NREM Sleep (% of TST)",
       "column": "Group 2",
-      "value": "10.11",
+      "value": "71.87",
       "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "NREM Sleep (% of TST)",
+      "column": "Group 2",
+      "value": "10.11",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of height_cm where apnea_feeling=1",
+          "computed_from": "df.loc[df['apnea_feeling']==np.int64(1), 'height_cm'].std()",
+          "battery_value": 10.1115572363306
+        },
+        {
+          "item": "std of age_years where referral_reason=Screen for disordered breathing PLMD",
+          "computed_from": "df.loc[df['referral_reason']=='Screen for disordered breathing PLMD', 'age_years'].std()",
+          "battery_value": 10.100336960848834
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
@@ -1205,15 +684,57 @@
       "table": "Sleep Statistics",
       "row": "Subjective Sleep Efficiency (%)",
       "column": "Group 1",
+      "value": "77.48",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of sleep_efficiency_pct where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'sleep_efficiency_pct'].mean()",
+          "battery_value": 77.4875
+        }
+      ]
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "Subjective Sleep Efficiency (%)",
+      "column": "Group 1",
       "value": "11.48",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of mixed_apnea_rem where poor_concentration=1",
+          "computed_from": "df.loc[df['poor_concentration']==np.int64(1), 'mixed_apnea_rem'].std()",
+          "battery_value": 11.484691904798671
+        }
+      ]
+    },
+    {
+      "table": "Sleep Statistics",
+      "row": "Subjective Sleep Efficiency (%)",
+      "column": "Group 2",
+      "value": "79.54",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of sleep_efficiency_pct where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'sleep_efficiency_pct'].mean()",
+          "battery_value": 79.54
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
       "row": "Subjective Sleep Efficiency (%)",
       "column": "Group 2",
       "value": "11.51",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of sleep_efficiency_pct where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'sleep_efficiency_pct'].std()",
+          "battery_value": 11.511559407830026
+        }
+      ]
     },
     {
       "table": "Sleep Statistics",
@@ -1233,6 +754,20 @@
       "table": "Sleep Study Results Table",
       "row": "Arousal Index (events/hr)",
       "column": "Group 1",
+      "value": "19.12",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of arousal_index",
+          "computed_from": "df['arousal_index'].mean()",
+          "battery_value": 19.121428571428574
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "Arousal Index (events/hr)",
+      "column": "Group 1",
       "value": "20.18",
       "verdict": "MATCH",
       "matches": [
@@ -1247,15 +782,57 @@
       "table": "Sleep Study Results Table",
       "row": "Arousal Index (events/hr)",
       "column": "Group 2",
+      "value": "14.41",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of arousal_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].mean()",
+          "battery_value": 14.41875
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "Arousal Index (events/hr)",
+      "column": "Group 2",
       "value": "17.26",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of arousal_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].std()",
+          "battery_value": 17.264030058794724
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "Arousal Index (events/hr)",
+      "column": "Group 3",
+      "value": "34.17",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of arousal_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].mean()",
+          "battery_value": 34.17
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
       "row": "Arousal Index (events/hr)",
       "column": "Group 3",
       "value": "22.33",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of arousal_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].std()",
+          "battery_value": 22.33114665911966
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
@@ -1268,8 +845,22 @@
       "table": "Sleep Study Results Table",
       "row": "PLMS Index (events/hr)",
       "column": "Group 1",
+      "value": "1.72",
+      "verdict": "MATCH (tie-break: overall)",
+      "matches": [
+        {
+          "item": "mean of plms_index",
+          "computed_from": "df['plms_index'].mean()",
+          "battery_value": 1.7214285714285713
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "PLMS Index (events/hr)",
+      "column": "Group 1",
       "value": "4.25",
-      "verdict": "MATCH",
+      "verdict": "MATCH (tie-break: overall)",
       "matches": [
         {
           "item": "std of plms_index",
@@ -1282,15 +873,57 @@
       "table": "Sleep Study Results Table",
       "row": "PLMS Index (events/hr)",
       "column": "Group 2",
+      "value": "2.14",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of plms_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'plms_index'].mean()",
+          "battery_value": 2.1468749999999996
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "PLMS Index (events/hr)",
+      "column": "Group 2",
       "value": "4.78",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of plms_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'plms_index'].std()",
+          "battery_value": 4.777499978899748
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "PLMS Index (events/hr)",
+      "column": "Group 3",
+      "value": "0.36",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of plms_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'plms_index'].mean()",
+          "battery_value": 0.36
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
       "row": "PLMS Index (events/hr)",
       "column": "Group 3",
       "value": "1.13",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of plms_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'plms_index'].std()",
+          "battery_value": 1.1384199576606167
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
@@ -1298,6 +931,13 @@
       "column": "overall",
       "value": "0.059",
       "verdict": "UNCHECKABLE (kind=other)"
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "REM-AHI (events/hr)",
+      "column": "Group 1",
+      "value": "59.92",
+      "verdict": "NO MATCH IN BATTERY"
     },
     {
       "table": "Sleep Study Results Table",
@@ -1317,8 +957,43 @@
       "table": "Sleep Study Results Table",
       "row": "REM-AHI (events/hr)",
       "column": "Group 2",
+      "value": "52.27",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ahi_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_rem'].mean()",
+          "battery_value": 52.278124999999996
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "REM-AHI (events/hr)",
+      "column": "Group 2",
       "value": "35.01",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ahi_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_rem'].std()",
+          "battery_value": 35.01735730320036
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "REM-AHI (events/hr)",
+      "column": "Group 3",
+      "value": "63.39",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ahi_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'ahi_rem'].mean()",
+          "battery_value": 63.39000000000001
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
@@ -1338,8 +1013,22 @@
       "table": "Sleep Study Results Table",
       "row": "NREM-AHI (events/hr)",
       "column": "Group 1",
-      "value": "33.72",
+      "value": "53.61",
       "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ahi_nonrem",
+          "computed_from": "df['ahi_nonrem'].mean()",
+          "battery_value": 53.61428571428571
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "NREM-AHI (events/hr)",
+      "column": "Group 1",
+      "value": "33.72",
+      "verdict": "MATCH (tie-break: overall)",
       "matches": [
         {
           "item": "std of ahi_nonrem",
@@ -1352,15 +1041,62 @@
       "table": "Sleep Study Results Table",
       "row": "NREM-AHI (events/hr)",
       "column": "Group 2",
+      "value": "50.9",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ahi_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_nonrem'].mean()",
+          "battery_value": 50.900000000000006
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "NREM-AHI (events/hr)",
+      "column": "Group 2",
       "value": "31.13",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ahi_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ahi_nonrem'].std()",
+          "battery_value": 31.137706630282654
+        }
+      ]
+    },
+    {
+      "table": "Sleep Study Results Table",
+      "row": "NREM-AHI (events/hr)",
+      "column": "Group 3",
+      "value": "62.3",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "mean of ahi_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'ahi_nonrem'].mean()",
+          "battery_value": 62.3
+        },
+        {
+          "item": "mean of ahi_rem where mallampati_score=2+",
+          "computed_from": "df.loc[df['mallampati_score']=='2+', 'ahi_rem'].mean()",
+          "battery_value": 62.3
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
       "row": "NREM-AHI (events/hr)",
       "column": "Group 3",
       "value": "41.61",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ahi_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'ahi_nonrem'].std()",
+          "battery_value": 41.610815901637885
+        }
+      ]
     },
     {
       "table": "Sleep Study Results Table",
@@ -1380,6 +1116,20 @@
       "table": "Table (Apneas in REM)",
       "row": "Obstructive Apneas in REM (n)",
       "column": "Group 1",
+      "value": "21.95",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of obstructive_apnea_rem",
+          "computed_from": "df['obstructive_apnea_rem'].mean()",
+          "battery_value": 21.952380952380953
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Obstructive Apneas in REM (n)",
+      "column": "Group 1",
       "value": "31.3",
       "verdict": "MATCH",
       "matches": [
@@ -1394,15 +1144,67 @@
       "table": "Table (Apneas in REM)",
       "row": "Obstructive Apneas in REM (n)",
       "column": "Group 2",
+      "value": "21.0",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "mean of awakenings_count where sleep_talking=2",
+          "computed_from": "df.loc[df['sleep_talking']==np.int64(2), 'awakenings_count'].mean()",
+          "battery_value": 21.0
+        },
+        {
+          "item": "mean of obstructive_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'obstructive_apnea_rem'].mean()",
+          "battery_value": 21.0
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Obstructive Apneas in REM (n)",
+      "column": "Group 2",
       "value": "29.63",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of obstructive_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'obstructive_apnea_rem'].std()",
+          "battery_value": 29.63324201396237
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Obstructive Apneas in REM (n)",
+      "column": "Group 3",
+      "value": "25.0",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "mean of obstructive_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'obstructive_apnea_rem'].mean()",
+          "battery_value": 25.0
+        },
+        {
+          "item": "mean of awakenings_count where mallampati_score=3",
+          "computed_from": "df.loc[df['mallampati_score']=='3', 'awakenings_count'].mean()",
+          "battery_value": 25.0
+        }
+      ]
     },
     {
       "table": "Table (Apneas in REM)",
       "row": "Obstructive Apneas in REM (n)",
       "column": "Group 3",
       "value": "37.76",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of obstructive_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'obstructive_apnea_rem'].std()",
+          "battery_value": 37.76829946455684
+        }
+      ]
     },
     {
       "table": "Table (Apneas in REM)",
@@ -1415,8 +1217,22 @@
       "table": "Table (Apneas in REM)",
       "row": "Central Apneas in REM (n)",
       "column": "Group 1",
-      "value": "2.69",
+      "value": "1.29",
       "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of central_apnea_rem",
+          "computed_from": "df['central_apnea_rem'].mean()",
+          "battery_value": 1.2857142857142858
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Central Apneas in REM (n)",
+      "column": "Group 1",
+      "value": "2.69",
+      "verdict": "MATCH (tie-break: overall)",
       "matches": [
         {
           "item": "std of central_apnea_rem",
@@ -1429,15 +1245,82 @@
       "table": "Table (Apneas in REM)",
       "row": "Central Apneas in REM (n)",
       "column": "Group 2",
+      "value": "1.0",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "mean of central_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where snoring=1",
+          "computed_from": "df.loc[df['snoring']==np.int64(1), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where night_sweats=2",
+          "computed_from": "df.loc[df['night_sweats']==np.int64(2), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of plms_index where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'plms_index'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_nonrem where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'central_apnea_nonrem'].mean()",
+          "battery_value": 1.0
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Central Apneas in REM (n)",
+      "column": "Group 2",
       "value": "1.64",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'central_apnea_rem'].std()",
+          "battery_value": 1.646109783506203
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Central Apneas in REM (n)",
+      "column": "Group 3",
+      "value": "2.2",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of central_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].mean()",
+          "battery_value": 2.2
+        }
+      ]
     },
     {
       "table": "Table (Apneas in REM)",
       "row": "Central Apneas in REM (n)",
       "column": "Group 3",
       "value": "4.73",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].std()",
+          "battery_value": 4.732863826479694
+        }
+      ]
     },
     {
       "table": "Table (Apneas in REM)",
@@ -1450,8 +1333,22 @@
       "table": "Table (Apneas in REM)",
       "row": "Mixed Apneas in REM (n)",
       "column": "Group 1",
-      "value": "9.4",
+      "value": "1.98",
       "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_rem",
+          "computed_from": "df['mixed_apnea_rem'].mean()",
+          "battery_value": 1.9761904761904763
+        }
+      ]
+    },
+    {
+      "table": "Table (Apneas in REM)",
+      "row": "Mixed Apneas in REM (n)",
+      "column": "Group 1",
+      "value": "9.4",
+      "verdict": "MATCH (tie-break: overall)",
       "matches": [
         {
           "item": "std of mixed_apnea_rem",
@@ -1464,13 +1361,13 @@
       "table": "Table (Apnea Metrics)",
       "row": "Unlabeled row (first data row)",
       "column": "Column 1",
-      "value": "2.69",
+      "value": "1.29",
       "verdict": "MATCH (restatement)",
       "matches": [
         {
-          "item": "std of central_apnea_rem",
-          "computed_from": "df['central_apnea_rem'].std()",
-          "battery_value": 2.6895072926749832
+          "item": "mean of central_apnea_rem",
+          "computed_from": "df['central_apnea_rem'].mean()",
+          "battery_value": 1.2857142857142858
         }
       ],
       "note": "duplicate publication of an already-verified statistic (different label, same number)"
@@ -1478,16 +1375,100 @@
     {
       "table": "Table (Apnea Metrics)",
       "row": "Unlabeled row (first data row)",
+      "column": "Column 1",
+      "value": "2.69",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where sleep_talking=1",
+          "computed_from": "df.loc[df['sleep_talking']==np.int64(1), 'central_apnea_rem'].std()",
+          "battery_value": 2.6880494333433607
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Unlabeled row (first data row)",
+      "column": "Column 2",
+      "value": "1.0",
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "mean of central_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where snoring=1",
+          "computed_from": "df.loc[df['snoring']==np.int64(1), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where night_sweats=2",
+          "computed_from": "df.loc[df['night_sweats']==np.int64(2), 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of plms_index where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'plms_index'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_rem where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'central_apnea_rem'].mean()",
+          "battery_value": 1.0
+        },
+        {
+          "item": "mean of central_apnea_nonrem where mallampati_score=4",
+          "computed_from": "df.loc[df['mallampati_score']=='4', 'central_apnea_nonrem'].mean()",
+          "battery_value": 1.0
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Unlabeled row (first data row)",
       "column": "Column 2",
       "value": "1.64",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'central_apnea_rem'].std()",
+          "battery_value": 1.646109783506203
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Unlabeled row (first data row)",
+      "column": "Column 3",
+      "value": "2.2",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of central_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].mean()",
+          "battery_value": 2.2
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Table (Apnea Metrics)",
       "row": "Unlabeled row (first data row)",
       "column": "Column 3",
       "value": "4.73",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'central_apnea_rem'].std()",
+          "battery_value": 4.732863826479694
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Table (Apnea Metrics)",
@@ -1500,13 +1481,13 @@
       "table": "Table (Apnea Metrics)",
       "row": "Mixed Apneas in REM (n)",
       "column": "Column 1",
-      "value": "9.4",
+      "value": "1.98",
       "verdict": "MATCH (restatement)",
       "matches": [
         {
-          "item": "std of mixed_apnea_rem",
-          "computed_from": "df['mixed_apnea_rem'].std()",
-          "battery_value": 9.405468298498137
+          "item": "mean of mixed_apnea_rem",
+          "computed_from": "df['mixed_apnea_rem'].mean()",
+          "battery_value": 1.9761904761904763
         }
       ],
       "note": "duplicate publication of an already-verified statistic (different label, same number)"
@@ -1514,16 +1495,77 @@
     {
       "table": "Table (Apnea Metrics)",
       "row": "Mixed Apneas in REM (n)",
+      "column": "Column 1",
+      "value": "9.4",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of height_cm where apnea_feeling=2",
+          "computed_from": "df.loc[df['apnea_feeling']==np.int64(2), 'height_cm'].std()",
+          "battery_value": 9.399454967953263
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Mixed Apneas in REM (n)",
+      "column": "Column 2",
+      "value": "0.53",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_rem'].mean()",
+          "battery_value": 0.53125
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Mixed Apneas in REM (n)",
       "column": "Column 2",
       "value": "1.31",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of central_apnea_rem where night_sweats=2",
+          "computed_from": "df.loc[df['night_sweats']==np.int64(2), 'central_apnea_rem'].std()",
+          "battery_value": 1.3093073414159542
+        },
+        {
+          "item": "std of mixed_apnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_rem'].std()",
+          "battery_value": 1.3194420863966856
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Mixed Apneas in REM (n)",
+      "column": "Column 3",
+      "value": "6.6",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_rem'].mean()",
+          "battery_value": 6.6
+        }
+      ]
     },
     {
       "table": "Table (Apnea Metrics)",
       "row": "Mixed Apneas in REM (n)",
       "column": "Column 3",
       "value": "19.12",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of mixed_apnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_rem'].std()",
+          "battery_value": 19.126479608705367
+        }
+      ]
     },
     {
       "table": "Table (Apnea Metrics)",
@@ -1531,6 +1573,20 @@
       "column": "Column 4",
       "value": "0.08",
       "verdict": "UNCHECKABLE (kind=other)"
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Obstructive Apneas in NREM (n)",
+      "column": "Column 1",
+      "value": "146.33",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of obstructive_apnea_nonrem",
+          "computed_from": "df['obstructive_apnea_nonrem'].mean()",
+          "battery_value": 146.33333333333334
+        }
+      ]
     },
     {
       "table": "Table (Apnea Metrics)",
@@ -1550,15 +1606,57 @@
       "table": "Table (Apnea Metrics)",
       "row": "Obstructive Apneas in NREM (n)",
       "column": "Column 2",
+      "value": "123.31",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of obstructive_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'obstructive_apnea_nonrem'].mean()",
+          "battery_value": 123.3125
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Obstructive Apneas in NREM (n)",
+      "column": "Column 2",
       "value": "139.62",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of obstructive_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'obstructive_apnea_nonrem'].std()",
+          "battery_value": 139.62494404654205
+        }
+      ]
+    },
+    {
+      "table": "Table (Apnea Metrics)",
+      "row": "Obstructive Apneas in NREM (n)",
+      "column": "Column 3",
+      "value": "220.0",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of obstructive_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'obstructive_apnea_nonrem'].mean()",
+          "battery_value": 220.0
+        }
+      ]
     },
     {
       "table": "Table (Apnea Metrics)",
       "row": "Obstructive Apneas in NREM (n)",
       "column": "Column 3",
       "value": "194.56",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of obstructive_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'obstructive_apnea_nonrem'].std()",
+          "battery_value": 194.56047331813772
+        }
+      ]
     },
     {
       "table": "Table (Apnea Metrics)",
@@ -1578,6 +1676,20 @@
       "table": "Mixed Apneas in NREM (n)",
       "row": "Mixed Apneas in NREM (n)",
       "column": "col_1",
+      "value": "8.4",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem",
+          "computed_from": "df['mixed_apnea_nonrem'].mean()",
+          "battery_value": 8.404761904761905
+        }
+      ]
+    },
+    {
+      "table": "Mixed Apneas in NREM (n)",
+      "row": "Mixed Apneas in NREM (n)",
+      "column": "col_1",
       "value": "18.62",
       "verdict": "MATCH",
       "matches": [
@@ -1592,15 +1704,67 @@
       "table": "Mixed Apneas in NREM (n)",
       "row": "Mixed Apneas in NREM (n)",
       "column": "col_2",
+      "value": "2.81",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 2.8125
+        }
+      ]
+    },
+    {
+      "table": "Mixed Apneas in NREM (n)",
+      "row": "Mixed Apneas in NREM (n)",
+      "column": "col_2",
       "value": "5.71",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 5.7104177577250805
+        },
+        {
+          "item": "std of ess_total where apnea_feeling=2",
+          "computed_from": "df.loc[df['apnea_feeling']==np.int64(2), 'ess_total'].std()",
+          "battery_value": 5.704980107726639
+        }
+      ]
+    },
+    {
+      "table": "Mixed Apneas in NREM (n)",
+      "row": "Mixed Apneas in NREM (n)",
+      "column": "col_3",
+      "value": "26.3",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 26.3
+        }
+      ]
     },
     {
       "table": "Mixed Apneas in NREM (n)",
       "row": "Mixed Apneas in NREM (n)",
       "column": "col_3",
       "value": "31.63",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of ahi_nonrem where morning_headache=1",
+          "computed_from": "df.loc[df['morning_headache']==np.int64(1), 'ahi_nonrem'].std()",
+          "battery_value": 31.631437930423246
+        },
+        {
+          "item": "std of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 31.637003650788426
+        }
+      ]
     },
     {
       "table": "Mixed Apneas in NREM (n)",
@@ -1608,6 +1772,20 @@
       "column": "col_4",
       "value": "0.0001",
       "verdict": "UNCHECKABLE (kind=other)"
+    },
+    {
+      "table": "Table (Hypopneas in REM)",
+      "row": "Hypopneas in REM (n)",
+      "column": "Group 1",
+      "value": "20.0",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_rem",
+          "computed_from": "df['hypopnea_rem'].mean()",
+          "battery_value": 20.0
+        }
+      ]
     },
     {
       "table": "Table (Hypopneas in REM)",
@@ -1627,15 +1805,57 @@
       "table": "Table (Hypopneas in REM)",
       "row": "Hypopneas in REM (n)",
       "column": "Group 2",
+      "value": "20.5",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'hypopnea_rem'].mean()",
+          "battery_value": 20.5
+        }
+      ]
+    },
+    {
+      "table": "Table (Hypopneas in REM)",
+      "row": "Hypopneas in REM (n)",
+      "column": "Group 2",
       "value": "22.72",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of hypopnea_rem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'hypopnea_rem'].std()",
+          "battery_value": 22.722732684366143
+        }
+      ]
+    },
+    {
+      "table": "Table (Hypopneas in REM)",
+      "row": "Hypopneas in REM (n)",
+      "column": "Group 3",
+      "value": "18.4",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_rem'].mean()",
+          "battery_value": 18.4
+        }
+      ]
     },
     {
       "table": "Table (Hypopneas in REM)",
       "row": "Hypopneas in REM (n)",
       "column": "Group 3",
       "value": "25.07",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of hypopnea_rem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_rem'].std()",
+          "battery_value": 25.069680669862727
+        }
+      ]
     },
     {
       "table": "Table (Hypopneas in REM)",
@@ -1648,8 +1868,36 @@
       "table": "Table (Hypopneas in NREM)",
       "row": "Hypopneas in NREM (n)",
       "column": "Group 1",
+      "value": "118.21",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_nonrem",
+          "computed_from": "df['hypopnea_nonrem'].mean()",
+          "battery_value": 118.21428571428571
+        }
+      ]
+    },
+    {
+      "table": "Table (Hypopneas in NREM)",
+      "row": "Hypopneas in NREM (n)",
+      "column": "Group 1",
       "value": "95.1",
       "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "Table (Hypopneas in NREM)",
+      "row": "Hypopneas in NREM (n)",
+      "column": "Group 2",
+      "value": "123.34",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'hypopnea_nonrem'].mean()",
+          "battery_value": 123.34375
+        }
+      ]
     },
     {
       "table": "Table (Hypopneas in NREM)",
@@ -1662,8 +1910,29 @@
       "table": "Table (Hypopneas in NREM)",
       "row": "Hypopneas in NREM (n)",
       "column": "Group 3",
+      "value": "101.8",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of hypopnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_nonrem'].mean()",
+          "battery_value": 101.8
+        }
+      ]
+    },
+    {
+      "table": "Table (Hypopneas in NREM)",
+      "row": "Hypopneas in NREM (n)",
+      "column": "Group 3",
       "value": "93.15",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of hypopnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'hypopnea_nonrem'].std()",
+          "battery_value": 93.15077383826001
+        }
+      ]
     },
     {
       "table": "Table (Hypopneas in NREM)",
@@ -1697,15 +1966,61 @@
       "table": "Key Findings from Sex-Stratified Comparisons",
       "row": "Arousal Index",
       "column": "Females",
+      "value": "34.17",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of arousal_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].mean()",
+          "battery_value": 34.17
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Key Findings from Sex-Stratified Comparisons",
+      "row": "Arousal Index",
+      "column": "Females",
       "value": "22.33",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "std of arousal_index where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'arousal_index'].std()",
+          "battery_value": 22.33114665911966
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Key Findings from Sex-Stratified Comparisons",
+      "row": "Arousal Index",
+      "column": "Males",
+      "value": "14.41",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of arousal_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].mean()",
+          "battery_value": 14.41875
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Key Findings from Sex-Stratified Comparisons",
       "row": "Arousal Index",
       "column": "Males",
       "value": "17.26",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "std of arousal_index where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'arousal_index'].std()",
+          "battery_value": 17.264030058794724
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Key Findings from Sex-Stratified Comparisons",
@@ -1718,15 +2033,69 @@
       "table": "Key Findings from Sex-Stratified Comparisons",
       "row": "NREM Mixed Apneas",
       "column": "Females",
+      "value": "26.3",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 26.3
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Key Findings from Sex-Stratified Comparisons",
+      "row": "NREM Mixed Apneas",
+      "column": "Females",
       "value": "31.63",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of ahi_nonrem where morning_headache=1",
+          "computed_from": "df.loc[df['morning_headache']==np.int64(1), 'ahi_nonrem'].std()",
+          "battery_value": 31.631437930423246
+        },
+        {
+          "item": "std of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 31.637003650788426
+        }
+      ]
+    },
+    {
+      "table": "Key Findings from Sex-Stratified Comparisons",
+      "row": "NREM Mixed Apneas",
+      "column": "Males",
+      "value": "2.81",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 2.8125
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Key Findings from Sex-Stratified Comparisons",
       "row": "NREM Mixed Apneas",
       "column": "Males",
       "value": "5.71",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 5.7104177577250805
+        },
+        {
+          "item": "std of ess_total where apnea_feeling=2",
+          "computed_from": "df.loc[df['apnea_feeling']==np.int64(2), 'ess_total'].std()",
+          "battery_value": 5.704980107726639
+        }
+      ]
     },
     {
       "table": "Key Findings from Sex-Stratified Comparisons",
@@ -1760,15 +2129,57 @@
       "table": "ESS Score Table",
       "row": "ESS Score",
       "column": "Male",
+      "value": "9.12",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ess_total where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ess_total'].mean()",
+          "battery_value": 9.125
+        }
+      ]
+    },
+    {
+      "table": "ESS Score Table",
+      "row": "ESS Score",
+      "column": "Male",
       "value": "6.22",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ess_total where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'ess_total'].std()",
+          "battery_value": 6.22041384371625
+        }
+      ]
+    },
+    {
+      "table": "ESS Score Table",
+      "row": "ESS Score",
+      "column": "Female",
+      "value": "12.2",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "mean of ess_total where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'ess_total'].mean()",
+          "battery_value": 12.2
+        }
+      ]
     },
     {
       "table": "ESS Score Table",
       "row": "ESS Score",
       "column": "Female",
       "value": "3.88",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of ess_total where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'ess_total'].std()",
+          "battery_value": 3.8815804341359037
+        }
+      ]
     },
     {
       "table": "ESS Score Table",
@@ -1906,6 +2317,13 @@
     {
       "table": "bgroup (One-Sample t-test)",
       "row": "NREM-AHI",
+      "column": "Mean",
+      "value": "64.26",
+      "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "bgroup (One-Sample t-test)",
+      "row": "NREM-AHI",
       "column": "SD",
       "value": "37.29",
       "verdict": "NO MATCH IN BATTERY"
@@ -1970,6 +2388,13 @@
       "table": "Results",
       "row": "Apnea-Hypopnea Index",
       "column": "REM sleep",
+      "value": "59.92",
+      "verdict": "NO MATCH IN BATTERY"
+    },
+    {
+      "table": "Results",
+      "row": "Apnea-Hypopnea Index",
+      "column": "REM sleep",
       "value": "36.32",
       "verdict": "MATCH (restatement)",
       "matches": [
@@ -1985,16 +2410,30 @@
       "table": "Results",
       "row": "Apnea-Hypopnea Index",
       "column": "NREM sleep",
-      "value": "33.72",
+      "value": "53.61",
       "verdict": "MATCH (restatement)",
       "matches": [
         {
-          "item": "std of ahi_nonrem",
-          "computed_from": "df['ahi_nonrem'].std()",
-          "battery_value": 33.72397693346767
+          "item": "mean of ahi_nonrem",
+          "computed_from": "df['ahi_nonrem'].mean()",
+          "battery_value": 53.61428571428571
         }
       ],
       "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Results",
+      "row": "Apnea-Hypopnea Index",
+      "column": "NREM sleep",
+      "value": "33.72",
+      "verdict": "MATCH",
+      "matches": [
+        {
+          "item": "std of hypopnea_rem where mallampati_score=3",
+          "computed_from": "df.loc[df['mallampati_score']=='3', 'hypopnea_rem'].std()",
+          "battery_value": 33.71943060017473
+        }
+      ]
     },
     {
       "table": "Results",
@@ -2042,15 +2481,69 @@
       "table": "Results",
       "row": "Mixed apneas during NREM sleep",
       "column": "females",
+      "value": "26.3",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 26.3
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
+    },
+    {
+      "table": "Results",
+      "row": "Mixed apneas during NREM sleep",
+      "column": "females",
       "value": "31.63",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of ahi_nonrem where morning_headache=1",
+          "computed_from": "df.loc[df['morning_headache']==np.int64(1), 'ahi_nonrem'].std()",
+          "battery_value": 31.631437930423246
+        },
+        {
+          "item": "std of mixed_apnea_nonrem where sex=2",
+          "computed_from": "df.loc[df['sex']==np.int64(2), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 31.637003650788426
+        }
+      ]
+    },
+    {
+      "table": "Results",
+      "row": "Mixed apneas during NREM sleep",
+      "column": "males",
+      "value": "2.81",
+      "verdict": "MATCH (restatement)",
+      "matches": [
+        {
+          "item": "mean of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].mean()",
+          "battery_value": 2.8125
+        }
+      ],
+      "note": "duplicate publication of an already-verified statistic (different label, same number)"
     },
     {
       "table": "Results",
       "row": "Mixed apneas during NREM sleep",
       "column": "males",
       "value": "5.71",
-      "verdict": "NO MATCH IN BATTERY"
+      "verdict": "UNRESOLVED COLLISION",
+      "matches": [
+        {
+          "item": "std of mixed_apnea_nonrem where sex=1",
+          "computed_from": "df.loc[df['sex']==np.int64(1), 'mixed_apnea_nonrem'].std()",
+          "battery_value": 5.7104177577250805
+        },
+        {
+          "item": "std of ess_total where apnea_feeling=2",
+          "computed_from": "df.loc[df['apnea_feeling']==np.int64(2), 'ess_total'].std()",
+          "battery_value": 5.704980107726639
+        }
+      ]
     },
     {
       "table": "Results",
@@ -2093,6 +2586,13 @@
       "column": "obesity (BMI ≥ 30 kg/m²)",
       "value": "9.88",
       "verdict": "UNCHECKABLE (kind=other)"
+    },
+    {
+      "table": "Results (Obesity subgroup)",
+      "row": "REM-AHI",
+      "column": "obesity (BMI ≥ 30 kg/m²)",
+      "value": "66.22",
+      "verdict": "NO MATCH IN BATTERY"
     },
     {
       "table": "Results (Obesity subgroup)",

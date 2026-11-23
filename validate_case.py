@@ -34,6 +34,27 @@ DATA = Path("sources/data_included.csv")
 EXTRACTED = Path("runs/extracted/extracted_gemma31_full.json")
 TOLERANCES = [0.001, 0.002, 0.005, 0.01, 0.02, 0.03, 0.05]
 
+# Provenance of the committed artifacts. An artifact records no model name, so
+# the report must not label a replay with whatever config.yaml happens to say —
+# that is how a gemma audit ended up stamped "cx/gpt-6-luna".
+ARTIFACT_MODELS = {
+    "extracted_gemma31_full": "gemma-4-31b",
+    "extracted_ling_full": "ling-3.0-flash",
+    "extracted_luna_full": "cx/gpt-6-luna",
+}
+
+
+def artifact_model(path: Path, fresh: bool) -> str:
+    """Who produced the extraction being audited.
+
+    --fresh rewrites the artifact from the configured endpoint, so only then is
+    the configured model the honest answer.
+    """
+    if fresh:
+        return core.model("extract")
+    return ARTIFACT_MODELS.get(path.stem, f"unknown ({path.name})")
+
+
 KNOWN_VALUE_ERRORS = [
     {"id": "E1", "label": "REM-AHI total mean = 59.92",
      "value": 59.92, "true_value": 54.92,
@@ -54,6 +75,10 @@ def main() -> None:
         print(f"re-extracting {SRC} ...")
         core.save_json(EXTRACTED, extract_paper(SRC))
         print(f"written: {EXTRACTED}")
+
+    fresh = "--fresh" in sys.argv
+    producer = artifact_model(EXTRACTED, fresh)
+    print(f"auditing {EXTRACTED.name} (extracted by {producer})")
 
     df = pd.read_csv(DATA)
     wanted = {str(e["value"]) for e in KNOWN_VALUE_ERRORS}
@@ -103,7 +128,8 @@ def main() -> None:
           "inside the window, so more published numbers become ties and are "
           "withheld as collisions instead of being credited.")
 
-    out = {"extraction_model": core.model("extract"),
+    out = {"extraction_model": producer,
+           "artifact": str(EXTRACTED),
            "tolerance": core.CONFIG["audit"]["tolerance"],
            "known_errors": KNOWN_VALUE_ERRORS, "detection": detection,
            "tolerance_sweep": sweep}

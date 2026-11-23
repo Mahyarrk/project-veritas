@@ -1,5 +1,6 @@
 {
-  "extraction_model": "cx/gpt-6-luna",
+  "extraction_model": "gemma-4-31b",
+  "artifact": "runs/extracted/extracted_gemma31_full.json",
   "tolerance": 0.01,
   "known_errors": [
     {

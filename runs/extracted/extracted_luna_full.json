@@ -1,0 +1,6840 @@
+[
+  {
+    "table": "Methods",
+    "row": "patients",
+    "column": "total",
+    "value": "55",
+    "unit": "patients",
+    "snippet": "In this cross-sectional study, nocturnal polysomnography (PSG) records of 55 adult patients (aged 20–65 years) referred to the Sleep Disorders Clinic at Qods Hospital between 2016 and 2021 (1395–1400 SH) with presumptive diagnoses of OSA and suspected Periodic Limb Movement Disorder (PLMD) were reviewed.",
+    "kind": "count",
+    "offsets": [
+      1619
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "age",
+    "column": "adult patients",
+    "value": "20",
+    "unit": "years",
+    "snippet": "In this cross-sectional study, nocturnal polysomnography (PSG) records of 55 adult patients (aged 20–65 years) referred to the Sleep Disorders Clinic at Qods Hospital between 2016 and 2021 (1395–1400 SH) with presumptive diagnoses of OSA and suspected Periodic Limb Movement Disorder (PLMD) were reviewed.",
+    "kind": "min",
+    "offsets": [
+      1619
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "age",
+    "column": "adult patients",
+    "value": "65",
+    "unit": "years",
+    "snippet": "In this cross-sectional study, nocturnal polysomnography (PSG) records of 55 adult patients (aged 20–65 years) referred to the Sleep Disorders Clinic at Qods Hospital between 2016 and 2021 (1395–1400 SH) with presumptive diagnoses of OSA and suspected Periodic Limb Movement Disorder (PLMD) were reviewed.",
+    "kind": "max",
+    "offsets": [
+      1619
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "excluded cases",
+    "column": "total",
+    "value": "Thirteen",
+    "unit": "cases",
+    "snippet": "Thirteen cases presenting with confounding neurological or isolated ENT pathologies were excluded.",
+    "kind": "count",
+    "offsets": [
+      1925
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "remaining patients",
+    "column": "total",
+    "value": "42",
+    "unit": "patients",
+    "snippet": "Polysomnographic and psychometric data from the remaining 42 patients (32 ma",
+    "kind": "count",
+    "offsets": [
+      2024
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "patients",
+    "column": "unspecified",
+    "value": "32",
+    "unit": "patients",
+    "snippet": "Polysomnographic and psychometric data from the remaining 42 patients (32 ma",
+    "kind": "count",
+    "offsets": [
+      2024
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "patients",
+    "column": "remaining patients",
+    "value": "42",
+    "unit": "patients",
+    "snippet": "Polysomnographic and psychometric data from the remaining 42 patients (32 males, 10 females) were extracted and subjected to comparative and correlational statistical analyses.",
+    "kind": "count",
+    "offsets": [
+      2024
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "patients",
+    "column": "males",
+    "value": "32",
+    "unit": "patients",
+    "snippet": "Polysomnographic and psychometric data from the remaining 42 patients (32 males, 10 females) were extracted and subjected to comparative and correlational statistical analyses.",
+    "kind": "count",
+    "offsets": [
+      2024
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methods",
+    "row": "patients",
+    "column": "females",
+    "value": "10",
+    "unit": "patients",
+    "snippet": "Polysomnographic and psychometric data from the remaining 42 patients (32 males, 10 females) were extracted and subjected to comparative and correlational statistical analyses.",
+    "kind": "count",
+    "offsets": [
+      2024
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "difference between REM-AHI and NREM-AHI",
+    "column": "",
+    "value": "0.001",
+    "unit": "",
+    "snippet": "A statistically significant difference was observed between REM-AHI and NREM-AHI ($p = 0.001$), demonstrating markedly aggravated respiratory events during REM sleep despite its shorter cumulative duration.",
+    "kind": "p",
+    "offsets": [
+      2215
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between total AHI and ODI",
+    "column": "",
+    "value": "0.570",
+    "unit": "",
+    "snippet": "Furthermore, total AHI demonstrated a strong, statistically significant positive correlation with the Oxygen Desaturation Index (ODI) ($r = 0.570$, $p = 0.0001$).",
+    "kind": "r",
+    "offsets": [
+      2422
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between total AHI and ODI",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Furthermore, total AHI demonstrated a strong, statistically significant positive correlation with the Oxygen Desaturation Index (ODI) ($r = 0.570$, $p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      2422
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Study Population and Exclusion Criteria",
+    "row": "adult patients",
+    "column": "total",
+    "value": "55",
+    "unit": "patients",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years o",
+    "kind": "count",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Study Population and Exclusion Criteria",
+    "row": "age",
+    "column": "minimum",
+    "value": "20",
+    "unit": "years",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years o",
+    "kind": "min",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Study Population and Exclusion Criteria",
+    "row": "age",
+    "column": "maximum",
+    "value": "65",
+    "unit": "years",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years o",
+    "kind": "max",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "age",
+    "column": "participants, minimum",
+    "value": "20",
+    "unit": "years",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years of age) evaluated at Qods Children's Hospital Sleep Disorders Center between 2016 and 2021 were reviewed.",
+    "kind": "min",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "age",
+    "column": "participants, maximum",
+    "value": "65",
+    "unit": "years",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years of age) evaluated at Qods Children's Hospital Sleep Disorders Center between 2016 and 2021 were reviewed.",
+    "kind": "max",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "patients reviewed",
+    "column": "total",
+    "value": "55",
+    "unit": "patients",
+    "snippet": "Diagnostic polysomnography records of 55 adult patients (20–65 years of age) evaluated at Qods Children's Hospital Sleep Disorders Center between 2016 and 2021 were reviewed.",
+    "kind": "count",
+    "offsets": [
+      4630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "isolated severe mechanical upper airway obstruction",
+    "column": "excluded",
+    "value": "4",
+    "unit": "patients",
+    "snippet": "Isolated severe mechanical upper airway obstruction ($n = 4$)",
+    "kind": "count",
+    "offsets": [
+      5025
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "normal diagnostic PSG without sleep pathology",
+    "column": "excluded",
+    "value": "4",
+    "unit": "patients",
+    "snippet": "Normal diagnostic PSG without sleep pathology ($n = 4$)",
+    "kind": "count",
+    "offsets": [
+      5091
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "narcolepsy",
+    "column": "excluded",
+    "value": "2",
+    "unit": "patients",
+    "snippet": "Narcolepsy ($n = 2$)",
+    "kind": "count",
+    "offsets": [
+      5151
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "active seizure disorder / Convulsions",
+    "column": "excluded",
+    "value": "1",
+    "unit": "patient",
+    "snippet": "Active seizure disorder / Convulsions ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5176
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "isolated primary snoring",
+    "column": "excluded",
+    "value": "1",
+    "unit": "patient",
+    "snippet": "Isolated primary snoring ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5228
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "parasomnia",
+    "column": "excluded",
+    "value": "1",
+    "unit": "patient",
+    "snippet": "Parasomnia ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5267
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "final analytical cohort",
+    "column": "total",
+    "value": "42",
+    "unit": "patients",
+    "snippet": "The final analytical cohort comprised **42 patients** (32 m",
+    "kind": "count",
+    "offsets": [
+      5291
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Methodology — Study Population and Exclusion Criteria",
+    "row": "patients, male",
+    "column": "final analytical cohort",
+    "value": "32",
+    "unit": "patients",
+    "snippet": "The final analytical cohort comprised **42 patients** (32 m",
+    "kind": "count",
+    "offsets": [
+      5291
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Convulsions",
+    "column": "",
+    "value": "1",
+    "unit": "",
+    "snippet": "Convulsions ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5202
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Isolated primary snoring",
+    "column": "",
+    "value": "1",
+    "unit": "",
+    "snippet": "Isolated primary snoring ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5228
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Parasomnia",
+    "column": "",
+    "value": "1",
+    "unit": "",
+    "snippet": "Parasomnia ($n = 1$)",
+    "kind": "count",
+    "offsets": [
+      5267
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Final analytical cohort",
+    "column": "total",
+    "value": "42",
+    "unit": "patients",
+    "snippet": "The final analytical cohort comprised **42 patients** (32 males, 10 females).",
+    "kind": "count",
+    "offsets": [
+      5291
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Final analytical cohort",
+    "column": "males",
+    "value": "32",
+    "unit": "patients",
+    "snippet": "The final analytical cohort comprised **42 patients** (32 males, 10 females).",
+    "kind": "count",
+    "offsets": [
+      5291
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Final analytical cohort",
+    "column": "females",
+    "value": "10",
+    "unit": "patients",
+    "snippet": "The final analytical cohort comprised **42 patients** (32 males, 10 females).",
+    "kind": "count",
+    "offsets": [
+      5291
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Scoring Criteria",
+    "row": "airflow amplitude drop defining apnea",
+    "column": "",
+    "value": "90%",
+    "unit": "%",
+    "snippet": "an apnea was defined as a $\\ge 90\\%$ drop in airflow amplitude lasting $\\ge 10$ seconds.",
+    "kind": "other",
+    "offsets": [
+      5991
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Scoring Criteria",
+    "row": "apnea duration threshold",
+    "column": "",
+    "value": "10",
+    "unit": "seconds",
+    "snippet": "an apnea was defined as a $\\ge 90\\%$ drop in airflow amplitude lasting $\\ge 10$ seconds.",
+    "kind": "other",
+    "offsets": [
+      5991
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Scoring Criteria",
+    "row": "airflow reduction defining hypopnea",
+    "column": "",
+    "value": "30%",
+    "unit": "%",
+    "snippet": "Hypopneas were scored as a $\\ge 30\\%$ reduction in airflow accompanied by $\\ge 3\\%$ arterial oxygen desaturation or an EEG arousal.",
+    "kind": "other",
+    "offsets": [
+      6080
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Scoring Criteria",
+    "row": "arterial oxygen desaturation threshold",
+    "column": "",
+    "value": "3%",
+    "unit": "%",
+    "snippet": "Hypopneas were scored as a $\\ge 30\\%$ reduction in airflow accompanied by $\\ge 3\\%$ arterial oxygen desaturation or an EEG arousal.",
+    "kind": "other",
+    "offsets": [
+      6080
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Subjective Sleepiness Assessment",
+    "row": "daytime sedentary scenarios",
+    "column": "ESS",
+    "value": "8",
+    "unit": "scenarios",
+    "snippet": "Subjective daytime hypersomnolence was quantified using the validated Persian translation of the **Epworth Sleepiness Scale (ESS)**, scoring dozing probability across 8 daytime sedentary scenarios on a 4-point Likert scale (0–3; aggregate range: 0–24).",
+    "kind": "count",
+    "offsets": [
+      6780
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Subjective Sleepiness Assessment",
+    "row": "Likert scale",
+    "column": "ESS",
+    "value": "4-point (0–3)",
+    "unit": "",
+    "snippet": "Subjective daytime hypersomnolence was quantified using the validated Persian translation of the **Epworth Sleepiness Scale (ESS)**, scoring dozing probability across 8 daytime sedentary scenarios on a 4-point Likert scale (0–3; aggregate range: 0–24).",
+    "kind": "other",
+    "offsets": [
+      6780
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Subjective Sleepiness Assessment",
+    "row": "aggregate score range",
+    "column": "ESS",
+    "value": "0–24",
+    "unit": "score",
+    "snippet": "Subjective daytime hypersomnolence was quantified using the validated Persian translation of the **Epworth Sleepiness Scale (ESS)**, scoring dozing probability across 8 daytime sedentary scenarios on a 4-point Likert scale (0–3; aggregate range: 0–24).",
+    "kind": "other",
+    "offsets": [
+      6780
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Subjective Sleepiness Assessment",
+    "row": "significant excessive daytime sleepiness threshold",
+    "column": "ESS",
+    "value": "≥ 8",
+    "unit": "score",
+    "snippet": "Consistent with standardized clinical diagnostic criteria, an ESS score $\\ge 8$ was operationalized as significant excessive daytime sleepiness.",
+    "kind": "other",
+    "offsets": [
+      7033
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "REM-AHI",
+    "column": "Gabryelska et al., mean",
+    "value": "5.8",
+    "unit": "",
+    "snippet": "mean $\\pm$ SD of REM-AHI $= 5.8 \\pm 1.9$; NREM-AHI $= 3.2 \\pm 1.55$; $p = 0.0001$",
+    "kind": "mean",
+    "offsets": [
+      7325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "REM-AHI",
+    "column": "Gabryelska et al., SD",
+    "value": "1.9",
+    "unit": "",
+    "snippet": "mean $\\pm$ SD of REM-AHI $= 5.8 \\pm 1.9$; NREM-AHI $= 3.2 \\pm 1.55$; $p = 0.0001$",
+    "kind": "std",
+    "offsets": [
+      7325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "NREM-AHI",
+    "column": "Gabryelska et al., mean",
+    "value": "3.2",
+    "unit": "",
+    "snippet": "mean $\\pm$ SD of REM-AHI $= 5.8 \\pm 1.9$; NREM-AHI $= 3.2 \\pm 1.55$; $p = 0.0001$",
+    "kind": "mean",
+    "offsets": [
+      7325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "NREM-AHI",
+    "column": "Gabryelska et al., SD",
+    "value": "1.55",
+    "unit": "",
+    "snippet": "mean $\\pm$ SD of REM-AHI $= 5.8 \\pm 1.9$; NREM-AHI $= 3.2 \\pm 1.55$; $p = 0.0001$",
+    "kind": "std",
+    "offsets": [
+      7325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "p-value",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "mean $\\pm$ SD of REM-AHI $= 5.8 \\pm 1.9$; NREM-AHI $= 3.2 \\pm 1.55$; $p = 0.0001$",
+    "kind": "p",
+    "offsets": [
+      7325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "sample size formula numerator",
+    "column": "",
+    "value": "93.89",
+    "unit": "",
+    "snippet": "n_1 = n_2 = \\frac{(S_1^2 + S_2^2)(Z_{1 - \\frac{\\alpha}{2}} + Z_{1 - \\beta})^2}{(\\bar{X}_1 - \\bar{X}_2)^2} = \\frac{93.89}{2.45} \\approx 40",
+    "kind": "other",
+    "offsets": [
+      7412
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "sample size formula denominator",
+    "column": "",
+    "value": "2.45",
+    "unit": "",
+    "snippet": "n_1 = n_2 = \\frac{(S_1^2 + S_2^2)(Z_{1 - \\frac{\\alpha}{2}} + Z_{1 - \\beta})^2}{(\\bar{X}_1 - \\bar{X}_2)^2} = \\frac{93.89}{2.45} \\approx 40",
+    "kind": "other",
+    "offsets": [
+      7412
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "calculated sample size",
+    "column": "each group",
+    "value": "40",
+    "unit": "participants",
+    "snippet": "n_1 = n_2 = \\frac{(S_1^2 + S_2^2)(Z_{1 - \\frac{\\alpha}{2}} + Z_{1 - \\beta})^2}{(\\bar{X}_1 - \\bar{X}_2)^2} = \\frac{93.89}{2.45} \\approx 40",
+    "kind": "count",
+    "offsets": [
+      7412
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "alpha",
+    "column": "",
+    "value": "0.05",
+    "unit": "",
+    "snippet": "Setting $\\alpha = 0.05$ (95% confidence level) and statistical power at $80\\%$ ($\\beta = 0.20$), the required sample size was computed as 40 participants.",
+    "kind": "other",
+    "offsets": [
+      7553
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "confidence level",
+    "column": "",
+    "value": "95%",
+    "unit": "",
+    "snippet": "Setting $\\alpha = 0.05$ (95% confidence level) and statistical power at $80\\%$ ($\\beta = 0.20$), the required sample size was computed as 40 participants.",
+    "kind": "other",
+    "offsets": [
+      7553
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "statistical power",
+    "column": "",
+    "value": "80%",
+    "unit": "",
+    "snippet": "Setting $\\alpha = 0.05$ (95% confidence level) and statistical power at $80\\%$ ($\\beta = 0.20$), the required sample size was computed as 40 participants.",
+    "kind": "other",
+    "offsets": [
+      7553
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "beta",
+    "column": "",
+    "value": "0.20",
+    "unit": "",
+    "snippet": "Setting $\\alpha = 0.05$ (95% confidence level) and statistical power at $80\\%$ ($\\beta = 0.20$), the required sample size was computed as 40 participants.",
+    "kind": "other",
+    "offsets": [
+      7553
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sample Size Calculation",
+    "row": "required sample size",
+    "column": "total",
+    "value": "40",
+    "unit": "participants",
+    "snippet": "Setting $\\alpha = 0.05$ (95% confidence level) and statistical power at $80\\%$ ($\\beta = 0.20$), the required sample size was computed as 40 participants.",
+    "kind": "count",
+    "offsets": [
+      7553
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Statistical Analysis",
+    "row": "statistical significance threshold",
+    "column": "alpha",
+    "value": "0.05",
+    "unit": "",
+    "snippet": "The alpha threshold for statistical significance was set at $p < 0.05$.",
+    "kind": "p",
+    "offsets": [
+      8182
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "number of men",
+    "column": "men",
+    "value": "32",
+    "unit": "",
+    "snippet": "The study population consisted of 32 men (76.2%) and 10 women (23.8%).",
+    "kind": "count",
+    "offsets": [
+      8318
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "men",
+    "column": "men",
+    "value": "76.2%",
+    "unit": "%",
+    "snippet": "The study population consisted of 32 men (76.2%) and 10 women (23.8%).",
+    "kind": "other",
+    "offsets": [
+      8318
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "number of women",
+    "column": "women",
+    "value": "10",
+    "unit": "",
+    "snippet": "The study population consisted of 32 men (76.2%) and 10 women (23.8%).",
+    "kind": "count",
+    "offsets": [
+      8318
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "women",
+    "column": "women",
+    "value": "23.8%",
+    "unit": "%",
+    "snippet": "The study population consisted of 32 men (76.2%) and 10 women (23.8%).",
+    "kind": "other",
+    "offsets": [
+      8318
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1",
+    "row": "Number",
+    "column": "Male",
+    "value": "32",
+    "unit": "",
+    "snippet": "| **Male**<br> | 32",
+    "kind": "count",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1",
+    "row": "Mean Age",
+    "column": "Male",
+    "value": "45.13",
+    "unit": "Years",
+    "snippet": "| **Male**<br> | 32\n\n | 45.13",
+    "kind": "mean",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1",
+    "row": "Standard Deviation",
+    "column": "Male",
+    "value": "9.39",
+    "unit": "Years",
+    "snippet": "| **Male**<br> | 32\n\n | 45.13\n\n | 9.39",
+    "kind": "std",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1",
+    "row": "Number",
+    "column": "Female",
+    "value": "10",
+    "unit": "",
+    "snippet": "| **Female**<br> | 10",
+    "kind": "count",
+    "offsets": [
+      8571
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1",
+    "row": "Mean Age",
+    "column": "Female",
+    "value": "50.",
+    "unit": "Years",
+    "snippet": "| **Female**<br> | 10\n\n | 50.",
+    "kind": "mean",
+    "offsets": [
+      8571
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "sample size",
+    "column": "Male",
+    "value": "32",
+    "unit": "",
+    "snippet": "| **Male**<br> | 32",
+    "kind": "count",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "mean age",
+    "column": "Male",
+    "value": "45.13",
+    "unit": "Years",
+    "snippet": "| **Male**<br> | 32\n\n | 45.13",
+    "kind": "mean",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "standard deviation of age",
+    "column": "Male",
+    "value": "9.39",
+    "unit": "Years",
+    "snippet": "| **Male**<br> | 32\n\n | 45.13\n\n | 9.39",
+    "kind": "std",
+    "offsets": [
+      8528
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "sample size",
+    "column": "Female",
+    "value": "10",
+    "unit": "",
+    "snippet": "| **Female**<br> | 10",
+    "kind": "count",
+    "offsets": [
+      8571
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "mean age",
+    "column": "Female",
+    "value": "50.50",
+    "unit": "Years",
+    "snippet": "| **Female**<br> | 10\n\n | 50.50",
+    "kind": "mean",
+    "offsets": [
+      8571
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "standard deviation of age",
+    "column": "Female",
+    "value": "12.50",
+    "unit": "Years",
+    "snippet": "| **Female**<br> | 10\n\n | 50.50\n\n | 12.50",
+    "kind": "std",
+    "offsets": [
+      8571
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "sample size",
+    "column": "Total Cohort",
+    "value": "42",
+    "unit": "",
+    "snippet": "| **Total Cohort** | 42 | 46.41",
+    "kind": "count",
+    "offsets": [
+      8617
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "mean age",
+    "column": "Total Cohort",
+    "value": "46.41",
+    "unit": "Years",
+    "snippet": "| **Total Cohort** | 42 | 46.41 | 10.31 |",
+    "kind": "mean",
+    "offsets": [
+      8617
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 1 (untitled)",
+    "row": "standard deviation of age",
+    "column": "Total Cohort",
+    "value": "10.31",
+    "unit": "Years",
+    "snippet": "| **Total Cohort** | 42 | 46.41 | 10.31 |",
+    "kind": "std",
+    "offsets": [
+      8617
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "mean BMI",
+    "column": "Male",
+    "value": "30.09",
+    "unit": "kg/m^2",
+    "snippet": "| **Male**<br> | 30.09\n\n | 4.83",
+    "kind": "mean",
+    "offsets": [
+      8801
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "standard deviation of BMI",
+    "column": "Male",
+    "value": "4.83",
+    "unit": "kg/m^2",
+    "snippet": "| **Male**<br> | 30.09\n\n | 4.83",
+    "kind": "std",
+    "offsets": [
+      8801
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "mean BMI",
+    "column": "Female",
+    "value": "32.32",
+    "unit": "kg/m^2",
+    "snippet": "| **Female**<br> | 32.32\n\n | 3.22",
+    "kind": "mean",
+    "offsets": [
+      8837
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "standard deviation of BMI",
+    "column": "Female",
+    "value": "3.22",
+    "unit": "kg/m^2",
+    "snippet": "| **Female**<br> | 32.32\n\n | 3.22",
+    "kind": "std",
+    "offsets": [
+      8837
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "mean BMI",
+    "column": "Total Cohort",
+    "value": "30.62",
+    "unit": "kg/m^2",
+    "snippet": "| **Total Cohort**<br> | 30.62\n\n | 4.57",
+    "kind": "mean",
+    "offsets": [
+      8875
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "standard deviation of BMI",
+    "column": "Total Cohort",
+    "value": "4.57",
+    "unit": "kg/m^2",
+    "snippet": "| **Total Cohort**<br> | 30.62\n\n | 4.57",
+    "kind": "std",
+    "offsets": [
+      8875
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "minimum BMI",
+    "column": "Overall cohort",
+    "value": "21.8",
+    "unit": "kg/m^2",
+    "snippet": "Overall cohort BMI ranged from $21.8$ to $43.3\\ \\text{kg/m}^2$.",
+    "kind": "min",
+    "offsets": [
+      8921
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 2",
+    "row": "maximum BMI",
+    "column": "Overall cohort",
+    "value": "43.3",
+    "unit": "kg/m^2",
+    "snippet": "Overall cohort BMI ranged from $21.8$ to $43.3\\ \\text{kg/m}^2$.",
+    "kind": "max",
+    "offsets": [
+      8921
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "sample size",
+    "column": "Male",
+    "value": "32",
+    "unit": "",
+    "snippet": "| Clinical Symptom | Male ($n = 32$) | Female ($n = 10$) | Total Prevalence ($n = 42$) |",
+    "kind": "count",
+    "offsets": [
+      9064
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "sample size",
+    "column": "Female",
+    "value": "10",
+    "unit": "",
+    "snippet": "| Clinical Symptom | Male ($n = 32$) | Female ($n = 10$) | Total Prevalence ($n = 42$) |",
+    "kind": "count",
+    "offsets": [
+      9064
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "sample size",
+    "column": "Total",
+    "value": "42",
+    "unit": "",
+    "snippet": "| Clinical Symptom | Male ($n = 32$) | Female ($n = 10$) | Total Prevalence ($n = 42$) |",
+    "kind": "count",
+    "offsets": [
+      9064
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "Habitual Snoring",
+    "column": "Male",
+    "value": "30",
+    "unit": "",
+    "snippet": "| **Habitual Snoring**<br> | 30\n\n | 8\n\n | 38 (90.5%) |",
+    "kind": "count",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "Habitual Snoring",
+    "column": "Female",
+    "value": "8",
+    "unit": "",
+    "snippet": "| **Habitual Snoring**<br> | 30\n\n | 8",
+    "kind": "count",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "Habitual Snoring",
+    "column": "Total",
+    "value": "38",
+    "unit": "",
+    "snippet": "| **Habitual Snoring**<br> | 30\n\n | 8\n\n | 38 (90.5%) |",
+    "kind": "count",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 3",
+    "row": "Habitual Snoring prevalence",
+    "column": "Total",
+    "value": "90.5%",
+    "unit": "%",
+    "snippet": "| **Habitual Snoring**<br> | 30\n\n | 8\n\n | 38 (90.5%) |",
+    "kind": "other",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "sample size",
+    "column": "Female",
+    "value": "10",
+    "unit": "",
+    "snippet": "Female ($n = 10$)",
+    "kind": "count",
+    "offsets": [
+      9103
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "sample size",
+    "column": "Total Prevalence",
+    "value": "42",
+    "unit": "",
+    "snippet": "Total Prevalence ($n = 42$)",
+    "kind": "count",
+    "offsets": [
+      9123
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Habitual Snoring",
+    "column": "unlabeled",
+    "value": "30",
+    "unit": "",
+    "snippet": "| **Habitual Snoring**<br> | 30",
+    "kind": "count",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Habitual Snoring",
+    "column": "Female",
+    "value": "8",
+    "unit": "",
+    "snippet": "| **Habitual Snoring**<br> | 30\n\n | 8",
+    "kind": "count",
+    "offsets": [
+      9179
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Habitual Snoring",
+    "column": "Total Prevalence",
+    "value": "38",
+    "unit": "",
+    "snippet": "38 (90.5%)",
+    "kind": "count",
+    "offsets": [
+      9221
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Habitual Snoring",
+    "column": "Total Prevalence",
+    "value": "90.5",
+    "unit": "%",
+    "snippet": "38 (90.5%)",
+    "kind": "other",
+    "offsets": [
+      9221
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Choking / Witnessed Apneas",
+    "column": "unlabeled",
+    "value": "20",
+    "unit": "",
+    "snippet": "| **Choking / Witnessed Apneas**<br> | 20",
+    "kind": "count",
+    "offsets": [
+      9234
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Choking / Witnessed Apneas",
+    "column": "Female",
+    "value": "9",
+    "unit": "",
+    "snippet": "| **Choking / Witnessed Apneas**<br> | 20\n\n | 9",
+    "kind": "count",
+    "offsets": [
+      9234
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Choking / Witnessed Apneas",
+    "column": "Total Prevalence",
+    "value": "29",
+    "unit": "",
+    "snippet": "29 (69.0%)",
+    "kind": "count",
+    "offsets": [
+      9286
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Choking / Witnessed Apneas",
+    "column": "Total Prevalence",
+    "value": "69.0",
+    "unit": "%",
+    "snippet": "29 (69.0%)",
+    "kind": "other",
+    "offsets": [
+      9286
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Impaired Daytime Concentration",
+    "column": "unlabeled",
+    "value": "13",
+    "unit": "",
+    "snippet": "| **Impaired Daytime Concentration**<br> | 13",
+    "kind": "count",
+    "offsets": [
+      9299
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Impaired Daytime Concentration",
+    "column": "Female",
+    "value": "1",
+    "unit": "",
+    "snippet": "| **Impaired Daytime Concentration**<br> | 13\n\n | 1",
+    "kind": "count",
+    "offsets": [
+      9299
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Impaired Daytime Concentration",
+    "column": "Total Prevalence",
+    "value": "14",
+    "unit": "",
+    "snippet": "14 (33.3%)",
+    "kind": "count",
+    "offsets": [
+      9355
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Impaired Daytime Concentration",
+    "column": "Total Prevalence",
+    "value": "33.3",
+    "unit": "%",
+    "snippet": "14 (33.3%)",
+    "kind": "other",
+    "offsets": [
+      9355
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Diaphoresis",
+    "column": "unlabeled",
+    "value": "6",
+    "unit": "",
+    "snippet": "| **Nocturnal Diaphoresis**<br> | 6",
+    "kind": "count",
+    "offsets": [
+      9368
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Diaphoresis",
+    "column": "Female",
+    "value": "2",
+    "unit": "",
+    "snippet": "| **Nocturnal Diaphoresis**<br> | 6\n\n | 2",
+    "kind": "count",
+    "offsets": [
+      9368
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Diaphoresis",
+    "column": "Total Prevalence",
+    "value": "8",
+    "unit": "",
+    "snippet": "8 (19.0%)",
+    "kind": "count",
+    "offsets": [
+      9414
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Diaphoresis",
+    "column": "Total Prevalence",
+    "value": "19.0",
+    "unit": "%",
+    "snippet": "8 (19.0%)",
+    "kind": "other",
+    "offsets": [
+      9414
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Morning Headaches",
+    "column": "unlabeled",
+    "value": "6",
+    "unit": "",
+    "snippet": "| **Morning Headaches**<br> | 6",
+    "kind": "count",
+    "offsets": [
+      9426
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Morning Headaches",
+    "column": "Female",
+    "value": "1",
+    "unit": "",
+    "snippet": "| **Morning Headaches**<br> | 6\n\n | 1",
+    "kind": "count",
+    "offsets": [
+      9426
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Morning Headaches",
+    "column": "Total Prevalence",
+    "value": "7",
+    "unit": "",
+    "snippet": "7 (16.7%)",
+    "kind": "count",
+    "offsets": [
+      9468
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Morning Headaches",
+    "column": "Total Prevalence",
+    "value": "16.7",
+    "unit": "%",
+    "snippet": "7 (16.7%)",
+    "kind": "other",
+    "offsets": [
+      9468
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Somniloquy (Sleep Talking)",
+    "column": "unlabeled",
+    "value": "0",
+    "unit": "",
+    "snippet": "| **Nocturnal Somniloquy (Sleep Talking)**<br> | 0",
+    "kind": "count",
+    "offsets": [
+      9480
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Somniloquy (Sleep Talking)",
+    "column": "Female",
+    "value": "1",
+    "unit": "",
+    "snippet": "| **Nocturnal Somniloquy (Sleep Talking)**<br> | 0\n\n | 1",
+    "kind": "count",
+    "offsets": [
+      9480
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Somniloquy (Sleep Talking)",
+    "column": "Total Prevalence",
+    "value": "1",
+    "unit": "",
+    "snippet": "1 (2.4%)",
+    "kind": "count",
+    "offsets": [
+      9541
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Nocturnal Somniloquy (Sleep Talking)",
+    "column": "Total Prevalence",
+    "value": "2.4",
+    "unit": "%",
+    "snippet": "1 (2.4%)",
+    "kind": "other",
+    "offsets": [
+      9541
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Frequent Nightmares",
+    "column": "unlabeled",
+    "value": "4",
+    "unit": "",
+    "snippet": "| **Frequent Nightmares**<br> | 4",
+    "kind": "count",
+    "offsets": [
+      9552
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Frequent Nightmares",
+    "column": "Female",
+    "value": "0",
+    "unit": "",
+    "snippet": "| **Frequent Nightmares**<br> | 4\n\n | 0",
+    "kind": "count",
+    "offsets": [
+      9552
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Frequent Nightmares",
+    "column": "Total Prevalence",
+    "value": "4",
+    "unit": "",
+    "snippet": "4 (9.5%)",
+    "kind": "count",
+    "offsets": [
+      9596
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table preceding Table 4",
+    "row": "Frequent Nightmares",
+    "column": "Total Prevalence",
+    "value": "9.5",
+    "unit": "%",
+    "snippet": "4 (9.5%)",
+    "kind": "other",
+    "offsets": [
+      9596
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Total Sleep Time",
+    "column": "Male",
+    "value": "362.04",
+    "unit": "minutes",
+    "snippet": "$362.04 \\pm 74.34$",
+    "kind": "mean",
+    "offsets": [
+      10083
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Total Sleep Time",
+    "column": "Male",
+    "value": "74.34",
+    "unit": "minutes",
+    "snippet": "$362.04 \\pm 74.34$",
+    "kind": "std",
+    "offsets": [
+      10083
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Total Sleep Time",
+    "column": "Female",
+    "value": "380.36",
+    "unit": "minutes",
+    "snippet": "$380.36 \\pm 51.55$",
+    "kind": "mean",
+    "offsets": [
+      10108
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Total Sleep Time",
+    "column": "Female",
+    "value": "51.55",
+    "unit": "minutes",
+    "snippet": "$380.36 \\pm 51.55$",
+    "kind": "std",
+    "offsets": [
+      10108
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Total Sleep Time",
+    "column": "p-value",
+    "value": "0.39",
+    "unit": "",
+    "snippet": "| **Total Sleep Time (minutes)**<br> | $362.04 \\pm 74.34$<br> | $380.36 \\pm 51.55$<br> | 0.39",
+    "kind": "p",
+    "offsets": [
+      10044
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "REM Sleep (% of TST)",
+    "column": "Male",
+    "value": "11.23",
+    "unit": "%",
+    "snippet": "$11.23 \\pm 7.72$",
+    "kind": "mean",
+    "offsets": [
+      10175
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "REM Sleep (% of TST)",
+    "column": "Male",
+    "value": "7.72",
+    "unit": "%",
+    "snippet": "$11.23 \\pm 7.72$",
+    "kind": "std",
+    "offsets": [
+      10175
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "REM Sleep (% of TST)",
+    "column": "Female",
+    "value": "10.62",
+    "unit": "%",
+    "snippet": "$10.62 \\pm 5.03$",
+    "kind": "mean",
+    "offsets": [
+      10198
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "REM Sleep (% of TST)",
+    "column": "Female",
+    "value": "5.03",
+    "unit": "%",
+    "snippet": "$10.62 \\pm 5.03$",
+    "kind": "std",
+    "offsets": [
+      10198
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "REM Sleep (% of TST)",
+    "column": "p-value",
+    "value": "0.81",
+    "unit": "",
+    "snippet": "| **REM Sleep (% of TST)**<br> | $11.23 \\pm 7.72$<br> | $10.62 \\pm 5.03$<br> | 0.81",
+    "kind": "p",
+    "offsets": [
+      10142
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "NREM Sleep (% of TST)",
+    "column": "Male",
+    "value": "69.24",
+    "unit": "%",
+    "snippet": "$69.24 \\pm 9.74$",
+    "kind": "mean",
+    "offsets": [
+      10264
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "NREM Sleep (% of TST)",
+    "column": "Male",
+    "value": "9.74",
+    "unit": "%",
+    "snippet": "$69.24 \\pm 9.74$",
+    "kind": "std",
+    "offsets": [
+      10264
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "NREM Sleep (% of TST)",
+    "column": "Female",
+    "value": "71.87",
+    "unit": "%",
+    "snippet": "$71.87 \\pm 10.11$",
+    "kind": "mean",
+    "offsets": [
+      10287
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "NREM Sleep (% of TST)",
+    "column": "Female",
+    "value": "10.11",
+    "unit": "%",
+    "snippet": "$71.87 \\pm 10.11$",
+    "kind": "std",
+    "offsets": [
+      10287
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "NREM Sleep (% of TST)",
+    "column": "p-value",
+    "value": "0.46",
+    "unit": "",
+    "snippet": "| **NREM Sleep (% of TST)**<br> | $69.24 \\pm 9.74$<br> | $71.87 \\pm 10.11$<br> | 0.46",
+    "kind": "p",
+    "offsets": [
+      10230
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Subjective Sleep Efficiency",
+    "column": "Male",
+    "value": "77.48",
+    "unit": "%",
+    "snippet": "$77.48 \\pm 11.48$",
+    "kind": "mean",
+    "offsets": [
+      10364,
+      11948
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Subjective Sleep Efficiency",
+    "column": "Male",
+    "value": "11.48",
+    "unit": "%",
+    "snippet": "$77.48 \\pm 11.48$",
+    "kind": "std",
+    "offsets": [
+      10364,
+      11948
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Subjective Sleep Efficiency",
+    "column": "Female",
+    "value": "79.54",
+    "unit": "%",
+    "snippet": "$79.54 \\pm 11.51$",
+    "kind": "mean",
+    "offsets": [
+      10388,
+      11972
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Subjective Sleep Efficiency",
+    "column": "Female",
+    "value": "11.51",
+    "unit": "%",
+    "snippet": "$79.54 \\pm 11.51$",
+    "kind": "std",
+    "offsets": [
+      10388,
+      11972
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 4",
+    "row": "Subjective Sleep Efficiency",
+    "column": "p-value",
+    "value": "0.62",
+    "unit": "",
+    "snippet": "| **Subjective Sleep Efficiency (%)**<br> | $77.48 \\pm 11.48$<br> | $79.54 \\pm 11.51$<br> | 0.62 |",
+    "kind": "p",
+    "offsets": [
+      10320
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Polysomnographic Architecture and Stage Distribution",
+    "row": "NREM sleep",
+    "column": "Overall cohort",
+    "value": "69.88%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefuln",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Polysomnographic Architecture and Stage Distribution",
+    "row": "REM sleep",
+    "column": "Overall cohort",
+    "value": "11.09%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefuln",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Polysomnographic Architecture and Stage Distribution",
+    "row": "Wakefulness",
+    "column": "Overall cohort",
+    "value": "19.03%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefuln",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified",
+    "row": "unspecified",
+    "column": "unspecified",
+    "value": "1.51",
+    "unit": "",
+    "snippet": "1.51$<br> | 0.62 |",
+    "kind": "other",
+    "offsets": [
+      10400
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified",
+    "row": "unspecified",
+    "column": "unspecified",
+    "value": "0.62",
+    "unit": "",
+    "snippet": "1.51$<br> | 0.62 |",
+    "kind": "other",
+    "offsets": [
+      10400
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "NREM sleep",
+    "column": "cohort",
+    "value": "69.88%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefulness after sleep onset**.",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep",
+    "column": "cohort",
+    "value": "11.09%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefulness after sleep onset**.",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "wakefulness after sleep onset",
+    "column": "cohort",
+    "value": "19.03%",
+    "unit": "%",
+    "snippet": "Overall nocturnal sleep composition across the cohort comprised **69.88% NREM sleep**, **11.09% REM sleep**, and **19.03% wakefulness after sleep onset**.",
+    "kind": "other",
+    "offsets": [
+      10420
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep percentage",
+    "column": "physiological norms",
+    "value": "20–25%",
+    "unit": "%",
+    "snippet": "REM sleep percentage was markedly depressed compared to physiological norms (expected: 20–25%).",
+    "kind": "other",
+    "offsets": [
+      10575
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N1 (Light Sleep)",
+    "column": "Cohort Mean",
+    "value": "11.53%",
+    "unit": "%",
+    "snippet": "| **N1 (Light Sleep)**<br> | 11.53%",
+    "kind": "mean",
+    "offsets": [
+      10881
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N1 (Light Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "3%",
+    "unit": "%",
+    "snippet": "| **N1 (Light Sleep)**<br> | 11.53%\n\n | 3% – 5%",
+    "kind": "other",
+    "offsets": [
+      10881
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N1 (Light Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "5%",
+    "unit": "%",
+    "snippet": "| **N1 (Light Sleep)**<br> | 11.53%\n\n | 3% – 5%",
+    "kind": "other",
+    "offsets": [
+      10881
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N2 (Intermediate Sleep)",
+    "column": "Cohort Mean",
+    "value": "53.56%",
+    "unit": "%",
+    "snippet": "| **N2 (Intermediate Sleep)**<br> | 53.56%",
+    "kind": "mean",
+    "offsets": [
+      10979
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N2 (Intermediate Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "50%",
+    "unit": "%",
+    "snippet": "| **N2 (Intermediate Sleep)**<br> | 53.56%\n\n | 50% – 55%",
+    "kind": "other",
+    "offsets": [
+      10979
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N2 (Intermediate Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "55%",
+    "unit": "%",
+    "snippet": "| **N2 (Intermediate Sleep)**<br> | 53.56%\n\n | 50% – 55%",
+    "kind": "other",
+    "offsets": [
+      10979
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "Cohort Mean",
+    "value": "4.76%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%",
+    "kind": "mean",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "≥ 8%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%\n\n | $\\ge 8\\% - 20\\%$<br>",
+    "kind": "other",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 5",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "Established Clinical Norm",
+    "value": "20%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%\n\n | $\\ge 8\\% - 20\\%$<br>",
+    "kind": "other",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "observed",
+    "value": "4.76%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%",
+    "kind": "other",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "normal limits, lower bound",
+    "value": "8%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%\n\n | $\\ge 8\\% - 20\\%$<br> | **Suppressed** (Loss of deep, restorative sleep)",
+    "kind": "other",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "N3 (Slow-Wave Sleep)",
+    "column": "normal limits, upper bound",
+    "value": "20%",
+    "unit": "%",
+    "snippet": "| **N3 (Slow-Wave Sleep)**<br> | 4.76%\n\n | $\\ge 8\\% - 20\\%$<br> | **Suppressed** (Loss of deep, restorative sleep)",
+    "kind": "other",
+    "offsets": [
+      11067
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "REM Sleep",
+    "column": "observed",
+    "value": "11.08%",
+    "unit": "%",
+    "snippet": "| **REM Sleep**<br> | 11.08%",
+    "kind": "other",
+    "offsets": [
+      11186
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "REM Sleep",
+    "column": "normal limits, lower bound",
+    "value": "20%",
+    "unit": "%",
+    "snippet": "| **REM Sleep**<br> | 11.08%\n\n | 20% – 25%",
+    "kind": "other",
+    "offsets": [
+      11186
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Sleep-stage comparison",
+    "row": "REM Sleep",
+    "column": "normal limits, upper bound",
+    "value": "25%",
+    "unit": "%",
+    "snippet": "| **REM Sleep**<br> | 11.08%\n\n | 20% – 25%",
+    "kind": "other",
+    "offsets": [
+      11186
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Total Cohort mean",
+    "value": "17.27",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Total Cohort SD",
+    "value": "15.75",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "std",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Male mean",
+    "value": "17.56",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Male SD",
+    "value": "16.02",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "std",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Female mean",
+    "value": "16.37",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "Female SD",
+    "value": "15.65",
+    "unit": "min",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "std",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Sleep Latency",
+    "column": "p-value",
+    "value": "0.83",
+    "unit": "",
+    "snippet": "| **Sleep Latency (min)**<br> | $17.27 \\pm 15.75$<br> | $17.56 \\pm 16.02$<br> | $16.37 \\pm 15.65$<br> | 0.83 (NS) |",
+    "kind": "p",
+    "offsets": [
+      11630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "Total Cohort mean",
+    "value": "27.00",
+    "unit": "Nocturnal awakenings",
+    "snippet": "| **Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br> | $28.62 \\pm 14.72$<br> | $21.",
+    "kind": "mean",
+    "offsets": [
+      11746
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "Total Cohort SD",
+    "value": "14.26",
+    "unit": "Nocturnal awakenings",
+    "snippet": "| **Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br> | $28.62 \\pm 14.72$<br> | $21.",
+    "kind": "std",
+    "offsets": [
+      11746
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "Male mean",
+    "value": "28.62",
+    "unit": "Nocturnal awakenings",
+    "snippet": "| **Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br> | $28.62 \\pm 14.72$<br> | $21.",
+    "kind": "mean",
+    "offsets": [
+      11746
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "Male SD",
+    "value": "14.72",
+    "unit": "Nocturnal awakenings",
+    "snippet": "| **Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br> | $28.62 \\pm 14.72$<br> | $21.",
+    "kind": "std",
+    "offsets": [
+      11746
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 6",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "Female",
+    "value": "21",
+    "unit": "Nocturnal awakenings",
+    "snippet": "| **Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br> | $28.62 \\pm 14.72$<br> | $21.",
+    "kind": "mean",
+    "offsets": [
+      11746
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 1",
+    "value": "27.00",
+    "unit": "nocturnal awakenings",
+    "snippet": "**Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br>",
+    "kind": "mean",
+    "offsets": [
+      11748
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 1",
+    "value": "14.26",
+    "unit": "nocturnal awakenings",
+    "snippet": "**Arousal Frequency (Nocturnal awakenings)**<br> | $27.00 \\pm 14.26$<br>",
+    "kind": "std",
+    "offsets": [
+      11748
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 2",
+    "value": "28.62",
+    "unit": "nocturnal awakenings",
+    "snippet": "$28.62 \\pm 14.72$",
+    "kind": "mean",
+    "offsets": [
+      11823
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 2",
+    "value": "14.72",
+    "unit": "nocturnal awakenings",
+    "snippet": "$28.62 \\pm 14.72$",
+    "kind": "std",
+    "offsets": [
+      11823
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 3",
+    "value": "21.80",
+    "unit": "nocturnal awakenings",
+    "snippet": "$21.80 \\pm 11.88$",
+    "kind": "mean",
+    "offsets": [
+      11847
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "group 3",
+    "value": "11.88",
+    "unit": "nocturnal awakenings",
+    "snippet": "$21.80 \\pm 11.88$",
+    "kind": "std",
+    "offsets": [
+      11847
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Frequency (Nocturnal awakenings)",
+    "column": "p-value",
+    "value": "0.19",
+    "unit": "",
+    "snippet": "| 0.19 (NS)",
+    "kind": "p",
+    "offsets": [
+      11869
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 1",
+    "value": "77.97",
+    "unit": "%",
+    "snippet": "**Sleep Efficiency Index (%)**<br> | $77.97 \\pm 12.15$<br>",
+    "kind": "mean",
+    "offsets": [
+      11887
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 1",
+    "value": "12.15",
+    "unit": "%",
+    "snippet": "**Sleep Efficiency Index (%)**<br> | $77.97 \\pm 12.15$<br>",
+    "kind": "std",
+    "offsets": [
+      11887
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 2",
+    "value": "77.48",
+    "unit": "%",
+    "snippet": "$77.48 \\pm 11.48$",
+    "kind": "mean",
+    "offsets": [
+      10364,
+      11948
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 2",
+    "value": "11.48",
+    "unit": "%",
+    "snippet": "$77.48 \\pm 11.48$",
+    "kind": "std",
+    "offsets": [
+      10364,
+      11948
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 3",
+    "value": "79.54",
+    "unit": "%",
+    "snippet": "$79.54 \\pm 11.51$",
+    "kind": "mean",
+    "offsets": [
+      10388,
+      11972
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "group 3",
+    "value": "11.51",
+    "unit": "%",
+    "snippet": "$79.54 \\pm 11.51$",
+    "kind": "std",
+    "offsets": [
+      10388,
+      11972
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Sleep Efficiency Index (%)",
+    "column": "p-value",
+    "value": "0.62",
+    "unit": "",
+    "snippet": "| 0.62 (NS)",
+    "kind": "p",
+    "offsets": [
+      11994
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 1",
+    "value": "19.12",
+    "unit": "events/hr",
+    "snippet": "**Arousal Index (events/hr)**<br> | $19.12 \\pm 20.18$<br>",
+    "kind": "mean",
+    "offsets": [
+      12010
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 1",
+    "value": "20.18",
+    "unit": "events/hr",
+    "snippet": "**Arousal Index (events/hr)**<br> | $19.12 \\pm 20.18$<br>",
+    "kind": "std",
+    "offsets": [
+      12010
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 2",
+    "value": "14.41",
+    "unit": "events/hr",
+    "snippet": "$14.41 \\pm 17.26$",
+    "kind": "mean",
+    "offsets": [
+      12070,
+      14115,
+      21508
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 2",
+    "value": "17.26",
+    "unit": "events/hr",
+    "snippet": "$14.41 \\pm 17.26$",
+    "kind": "std",
+    "offsets": [
+      12070,
+      14115,
+      21508
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 3",
+    "value": "34.17",
+    "unit": "events/hr",
+    "snippet": "$34.17 \\pm 22.33$",
+    "kind": "mean",
+    "offsets": [
+      12094,
+      14093,
+      21486
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "group 3",
+    "value": "22.33",
+    "unit": "events/hr",
+    "snippet": "$34.17 \\pm 22.33$",
+    "kind": "std",
+    "offsets": [
+      12094,
+      14093,
+      21486
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "Arousal Index (events/hr)",
+    "column": "p-value",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "**0.005**",
+    "kind": "p",
+    "offsets": [
+      12118
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 1",
+    "value": "1.72",
+    "unit": "events/hr",
+    "snippet": "**PLMS Index (events/hr)**<br> | $1.72 \\pm 4.25$<br>",
+    "kind": "mean",
+    "offsets": [
+      12136
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 1",
+    "value": "4.25",
+    "unit": "events/hr",
+    "snippet": "**PLMS Index (events/hr)**<br> | $1.72 \\pm 4.25$<br>",
+    "kind": "std",
+    "offsets": [
+      12136
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 2",
+    "value": "2.14",
+    "unit": "events/hr",
+    "snippet": "$2.14 \\pm 4.78$",
+    "kind": "mean",
+    "offsets": [
+      12191
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 2",
+    "value": "4.78",
+    "unit": "events/hr",
+    "snippet": "$2.14 \\pm 4.78$",
+    "kind": "std",
+    "offsets": [
+      12191
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 3",
+    "value": "0.36",
+    "unit": "events/hr",
+    "snippet": "$0.36 \\pm 1.13$",
+    "kind": "mean",
+    "offsets": [
+      12213
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "group 3",
+    "value": "1.13",
+    "unit": "events/hr",
+    "snippet": "$0.36 \\pm 1.13$",
+    "kind": "std",
+    "offsets": [
+      12213
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "PLMS Index (events/hr)",
+    "column": "p-value",
+    "value": "0.059",
+    "unit": "",
+    "snippet": "| 0.059",
+    "kind": "p",
+    "offsets": [
+      12233
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 1",
+    "value": "59.92",
+    "unit": "events/hr",
+    "snippet": "**REM-AHI (events/hr)**<br> | $59.92 \\pm 36.32$<br>",
+    "kind": "mean",
+    "offsets": [
+      12247
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 1",
+    "value": "36.32",
+    "unit": "events/hr",
+    "snippet": "**REM-AHI (events/hr)**<br> | $59.92 \\pm 36.32$<br>",
+    "kind": "std",
+    "offsets": [
+      12247
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 2",
+    "value": "52.27",
+    "unit": "events/hr",
+    "snippet": "$52.27 \\pm 35.01$",
+    "kind": "mean",
+    "offsets": [
+      12301
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 2",
+    "value": "35.01",
+    "unit": "events/hr",
+    "snippet": "$52.27 \\pm 35.01$",
+    "kind": "std",
+    "offsets": [
+      12301
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 3",
+    "value": "63.39",
+    "unit": "events/hr",
+    "snippet": "$63.39 \\pm 31.04$",
+    "kind": "mean",
+    "offsets": [
+      12325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "group 3",
+    "value": "31.04",
+    "unit": "events/hr",
+    "snippet": "$63.39 \\pm 31.04$",
+    "kind": "std",
+    "offsets": [
+      12325
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "REM-AHI (events/hr)",
+    "column": "p-value",
+    "value": "0.994",
+    "unit": "",
+    "snippet": "| 0.994 (NS)",
+    "kind": "p",
+    "offsets": [
+      12347
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 1",
+    "value": "53.61",
+    "unit": "events/hr",
+    "snippet": "**NREM-AHI (events/hr)**<br> | $53.61 \\pm 33.72$<br>",
+    "kind": "mean",
+    "offsets": [
+      12366
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 1",
+    "value": "33.72",
+    "unit": "events/hr",
+    "snippet": "**NREM-AHI (events/hr)**<br> | $53.61 \\pm 33.72$<br>",
+    "kind": "std",
+    "offsets": [
+      12366
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 2",
+    "value": "50.90",
+    "unit": "events/hr",
+    "snippet": "$50.90 \\pm 31.13$",
+    "kind": "mean",
+    "offsets": [
+      12421
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 2",
+    "value": "31.13",
+    "unit": "events/hr",
+    "snippet": "$50.90 \\pm 31.13$",
+    "kind": "std",
+    "offsets": [
+      12421
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 3",
+    "value": "62.30",
+    "unit": "events/hr",
+    "snippet": "$62.30 \\pm 41.61$",
+    "kind": "mean",
+    "offsets": [
+      12445
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "group 3",
+    "value": "41.61",
+    "unit": "events/hr",
+    "snippet": "$62.30 \\pm 41.61$",
+    "kind": "std",
+    "offsets": [
+      12445
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "unspecified table",
+    "row": "NREM-AHI (events/hr)",
+    "column": "p-value",
+    "value": "0.093",
+    "unit": "",
+    "snippet": "| 0.093 (NS)",
+    "kind": "p",
+    "offsets": [
+      12467
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "unknown preceding row",
+    "column": "p-value",
+    "value": ".994",
+    "unit": "",
+    "snippet": ".994 (NS)",
+    "kind": "p",
+    "offsets": [
+      12350
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "first data column",
+    "value": "53.61",
+    "unit": "events/hr",
+    "snippet": "$53.61 \\pm 33.72$",
+    "kind": "mean",
+    "offsets": [
+      12397,
+      15013,
+      20030
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "first data column",
+    "value": "33.72",
+    "unit": "events/hr",
+    "snippet": "$53.61 \\pm 33.72$",
+    "kind": "std",
+    "offsets": [
+      12397,
+      15013,
+      20030
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "second data column",
+    "value": "50.90",
+    "unit": "events/hr",
+    "snippet": "$50.90 \\pm 31.13$",
+    "kind": "mean",
+    "offsets": [
+      12421
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "second data column",
+    "value": "31.13",
+    "unit": "events/hr",
+    "snippet": "$50.90 \\pm 31.13$",
+    "kind": "std",
+    "offsets": [
+      12421
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "third data column",
+    "value": "62.30",
+    "unit": "events/hr",
+    "snippet": "$62.30 \\pm 41.61$",
+    "kind": "mean",
+    "offsets": [
+      12445
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "third data column",
+    "value": "41.61",
+    "unit": "events/hr",
+    "snippet": "$62.30 \\pm 41.61$",
+    "kind": "std",
+    "offsets": [
+      12445
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "NREM-AHI",
+    "column": "p-value",
+    "value": "0.093",
+    "unit": "",
+    "snippet": "0.093 (NS)",
+    "kind": "p",
+    "offsets": [
+      12469
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "first data column",
+    "value": "21.95",
+    "unit": "n",
+    "snippet": "$21.95 \\pm 31.30$",
+    "kind": "mean",
+    "offsets": [
+      12526
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "first data column",
+    "value": "31.30",
+    "unit": "n",
+    "snippet": "$21.95 \\pm 31.30$",
+    "kind": "std",
+    "offsets": [
+      12526
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "second data column",
+    "value": "21.00",
+    "unit": "n",
+    "snippet": "$21.00 \\pm 29.63$",
+    "kind": "mean",
+    "offsets": [
+      12550
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "second data column",
+    "value": "29.63",
+    "unit": "n",
+    "snippet": "$21.00 \\pm 29.63$",
+    "kind": "std",
+    "offsets": [
+      12550
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "third data column",
+    "value": "25.00",
+    "unit": "n",
+    "snippet": "$25.00 \\pm 37.76$",
+    "kind": "mean",
+    "offsets": [
+      12574
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "third data column",
+    "value": "37.76",
+    "unit": "n",
+    "snippet": "$25.00 \\pm 37.76$",
+    "kind": "std",
+    "offsets": [
+      12574
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in REM",
+    "column": "p-value",
+    "value": "0.73",
+    "unit": "",
+    "snippet": "0.73 (NS)",
+    "kind": "p",
+    "offsets": [
+      12598
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "first data column",
+    "value": "1.29",
+    "unit": "n",
+    "snippet": "$1.29 \\pm 2.69$",
+    "kind": "mean",
+    "offsets": [
+      12648
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "first data column",
+    "value": "2.69",
+    "unit": "n",
+    "snippet": "$1.29 \\pm 2.69$",
+    "kind": "std",
+    "offsets": [
+      12648
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "second data column",
+    "value": "1.00",
+    "unit": "n",
+    "snippet": "$1.00 \\pm 1.64$",
+    "kind": "mean",
+    "offsets": [
+      12670
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "second data column",
+    "value": "1.64",
+    "unit": "n",
+    "snippet": "$1.00 \\pm 1.64$",
+    "kind": "std",
+    "offsets": [
+      12670
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "third data column",
+    "value": "2.20",
+    "unit": "n",
+    "snippet": "$2.20 \\pm 4.73$",
+    "kind": "mean",
+    "offsets": [
+      12692
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "third data column",
+    "value": "4.73",
+    "unit": "n",
+    "snippet": "$2.20 \\pm 4.73$",
+    "kind": "std",
+    "offsets": [
+      12692
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in REM",
+    "column": "p-value",
+    "value": "0.23",
+    "unit": "",
+    "snippet": "0.23 (NS)",
+    "kind": "p",
+    "offsets": [
+      12714
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "first data column",
+    "value": "1.98",
+    "unit": "n",
+    "snippet": "$1.98 \\pm 9.40$",
+    "kind": "mean",
+    "offsets": [
+      12762
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "first data column",
+    "value": "9.40",
+    "unit": "n",
+    "snippet": "$1.98 \\pm 9.40$",
+    "kind": "std",
+    "offsets": [
+      12762
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "second data column",
+    "value": "0.53",
+    "unit": "n",
+    "snippet": "$0.53 \\pm 1.31$",
+    "kind": "mean",
+    "offsets": [
+      12784
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "second data column",
+    "value": "1.31",
+    "unit": "n",
+    "snippet": "$0.53 \\pm 1.31$",
+    "kind": "std",
+    "offsets": [
+      12784
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "third data column",
+    "value": "6.60",
+    "unit": "n",
+    "snippet": "$6.60 \\pm 19.12$",
+    "kind": "mean",
+    "offsets": [
+      12806
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "third data column",
+    "value": "19.12",
+    "unit": "n",
+    "snippet": "$6.60 \\pm 19.12$",
+    "kind": "std",
+    "offsets": [
+      12806
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in REM",
+    "column": "p-value",
+    "value": "0.08",
+    "unit": "",
+    "snippet": "0.08 (NS)",
+    "kind": "p",
+    "offsets": [
+      12829,
+      13560
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "first data column",
+    "value": "146.33",
+    "unit": "n",
+    "snippet": "$146.33 \\pm 157.43$",
+    "kind": "mean",
+    "offsets": [
+      12884
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "first data column",
+    "value": "157.43",
+    "unit": "n",
+    "snippet": "$146.33 \\pm 157.43$",
+    "kind": "std",
+    "offsets": [
+      12884
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "second data column",
+    "value": "123.31",
+    "unit": "n",
+    "snippet": "$123.31 \\pm 139.62$",
+    "kind": "mean",
+    "offsets": [
+      12910
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "second data column",
+    "value": "139.62",
+    "unit": "n",
+    "snippet": "$123.31 \\pm 139.62$",
+    "kind": "std",
+    "offsets": [
+      12910
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "third data column",
+    "value": "220.00",
+    "unit": "n",
+    "snippet": "$220.00 \\pm 194.56$",
+    "kind": "mean",
+    "offsets": [
+      12936
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "third data column",
+    "value": "194.56",
+    "unit": "n",
+    "snippet": "$220.00 \\pm 194.56$",
+    "kind": "std",
+    "offsets": [
+      12936
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Obstructive Apneas in NREM",
+    "column": "p-value",
+    "value": "0.089",
+    "unit": "",
+    "snippet": "0.089 (NS)",
+    "kind": "p",
+    "offsets": [
+      12962
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "first data column",
+    "value": "6.81",
+    "unit": "n",
+    "snippet": "$6.81 \\pm 7.80$",
+    "kind": "mean",
+    "offsets": [
+      13014
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "first data column",
+    "value": "7.80",
+    "unit": "n",
+    "snippet": "$6.81 \\pm 7.80$",
+    "kind": "std",
+    "offsets": [
+      13014
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "second data column",
+    "value": "7.34",
+    "unit": "n",
+    "snippet": "$7.34 \\pm 8.05$",
+    "kind": "mean",
+    "offsets": [
+      13036
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "second data column",
+    "value": "8.05",
+    "unit": "n",
+    "snippet": "$7.34 \\pm 8.05$",
+    "kind": "std",
+    "offsets": [
+      13036
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "third data column",
+    "value": "5.10",
+    "unit": "n",
+    "snippet": "$5.10 \\pm 7.01$",
+    "kind": "mean",
+    "offsets": [
+      13058
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "third data column",
+    "value": "7.01",
+    "unit": "n",
+    "snippet": "$5.10 \\pm 7.01$",
+    "kind": "std",
+    "offsets": [
+      13058
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Central Apneas in NREM",
+    "column": "p-value",
+    "value": "0.43",
+    "unit": "",
+    "snippet": "0.43 (NS)",
+    "kind": "p",
+    "offsets": [
+      13080
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in NREM",
+    "column": "first data column",
+    "value": "8.40",
+    "unit": "n",
+    "snippet": "$8.40 \\pm 18.62$",
+    "kind": "mean",
+    "offsets": [
+      13129
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "",
+    "row": "Mixed Apneas in NREM",
+    "column": "first data column",
+    "value": "18.62",
+    "unit": "n",
+    "snippet": "$8.40 \\pm 18.62$",
+    "kind": "std",
+    "offsets": [
+      13129
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "first data column",
+    "value": "6.81",
+    "unit": "n",
+    "snippet": "$6.81 \\pm 7.80$",
+    "kind": "mean",
+    "offsets": [
+      13014
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "first data column",
+    "value": "7.80",
+    "unit": "n",
+    "snippet": "$6.81 \\pm 7.80$",
+    "kind": "std",
+    "offsets": [
+      13014
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "second data column",
+    "value": "7.34",
+    "unit": "n",
+    "snippet": "$7.34 \\pm 8.05$",
+    "kind": "mean",
+    "offsets": [
+      13036
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "second data column",
+    "value": "8.05",
+    "unit": "n",
+    "snippet": "$7.34 \\pm 8.05$",
+    "kind": "std",
+    "offsets": [
+      13036
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "third data column",
+    "value": "5.10",
+    "unit": "n",
+    "snippet": "$5.10 \\pm 7.01$",
+    "kind": "mean",
+    "offsets": [
+      13058
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "third data column",
+    "value": "7.01",
+    "unit": "n",
+    "snippet": "$5.10 \\pm 7.01$",
+    "kind": "std",
+    "offsets": [
+      13058
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "M (n)",
+    "column": "p-value",
+    "value": "0.43 (NS)",
+    "unit": "",
+    "snippet": "0.43 (NS)",
+    "kind": "p",
+    "offsets": [
+      13080
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "first data column",
+    "value": "8.40",
+    "unit": "n",
+    "snippet": "$8.40 \\pm 18.62$",
+    "kind": "mean",
+    "offsets": [
+      13129
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "first data column",
+    "value": "18.62",
+    "unit": "n",
+    "snippet": "$8.40 \\pm 18.62$",
+    "kind": "std",
+    "offsets": [
+      13129
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "second data column",
+    "value": "2.81",
+    "unit": "n",
+    "snippet": "$2.81 \\pm 5.71$",
+    "kind": "mean",
+    "offsets": [
+      13152,
+      14294,
+      21630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "second data column",
+    "value": "5.71",
+    "unit": "n",
+    "snippet": "$2.81 \\pm 5.71$",
+    "kind": "std",
+    "offsets": [
+      13152,
+      14294,
+      21630
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "third data column",
+    "value": "26.30",
+    "unit": "n",
+    "snippet": "$26.30 \\pm 31.63$",
+    "kind": "mean",
+    "offsets": [
+      13174,
+      14272,
+      21608
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "third data column",
+    "value": "31.63",
+    "unit": "n",
+    "snippet": "$26.30 \\pm 31.63$",
+    "kind": "std",
+    "offsets": [
+      13174,
+      14272,
+      21608
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mixed Apneas in NREM (n)",
+    "column": "p-value",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "**0.0001**",
+    "kind": "p",
+    "offsets": [
+      13198
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "first data column",
+    "value": "20.00",
+    "unit": "n",
+    "snippet": "$20.00 \\pm 23.00$",
+    "kind": "mean",
+    "offsets": [
+      13248
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "first data column",
+    "value": "23.00",
+    "unit": "n",
+    "snippet": "$20.00 \\pm 23.00$",
+    "kind": "std",
+    "offsets": [
+      13248
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "second data column",
+    "value": "20.50",
+    "unit": "n",
+    "snippet": "$20.50 \\pm 22.72$",
+    "kind": "mean",
+    "offsets": [
+      13272
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "second data column",
+    "value": "22.72",
+    "unit": "n",
+    "snippet": "$20.50 \\pm 22.72$",
+    "kind": "std",
+    "offsets": [
+      13272
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "third data column",
+    "value": "18.40",
+    "unit": "n",
+    "snippet": "$18.40 \\pm 25.07$",
+    "kind": "mean",
+    "offsets": [
+      13296
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "third data column",
+    "value": "25.07",
+    "unit": "n",
+    "snippet": "$18.40 \\pm 25.07$",
+    "kind": "std",
+    "offsets": [
+      13296
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in REM (n)",
+    "column": "p-value",
+    "value": "0.80 (NS)",
+    "unit": "",
+    "snippet": "0.80 (NS)",
+    "kind": "p",
+    "offsets": [
+      13320
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "first data column",
+    "value": "118.21",
+    "unit": "n",
+    "snippet": "$118.21 \\pm 95.10$",
+    "kind": "mean",
+    "offsets": [
+      13366
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "first data column",
+    "value": "95.10",
+    "unit": "n",
+    "snippet": "$118.21 \\pm 95.10$",
+    "kind": "std",
+    "offsets": [
+      13366
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "second data column",
+    "value": "123.34",
+    "unit": "n",
+    "snippet": "$123.34 \\pm 96.20$",
+    "kind": "mean",
+    "offsets": [
+      13387
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "second data column",
+    "value": "96.20",
+    "unit": "n",
+    "snippet": "$123.34 \\pm 96.20$",
+    "kind": "std",
+    "offsets": [
+      13387
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "third data column",
+    "value": "101.80",
+    "unit": "n",
+    "snippet": "$101.80 \\pm 93.15$",
+    "kind": "mean",
+    "offsets": [
+      13408
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "third data column",
+    "value": "93.15",
+    "unit": "n",
+    "snippet": "$101.80 \\pm 93.15$",
+    "kind": "std",
+    "offsets": [
+      13408
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Hypopneas in NREM (n)",
+    "column": "p-value",
+    "value": "0.53 (NS)",
+    "unit": "",
+    "snippet": "0.53 (NS)",
+    "kind": "p",
+    "offsets": [
+      13433
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "first data column",
+    "value": "92.01",
+    "unit": "%",
+    "snippet": "$92.01 \\pm 3.33$",
+    "kind": "mean",
+    "offsets": [
+      13491
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "first data column",
+    "value": "3.33",
+    "unit": "%",
+    "snippet": "$92.01 \\pm 3.33$",
+    "kind": "std",
+    "offsets": [
+      13491
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "second data column",
+    "value": "91.52",
+    "unit": "%",
+    "snippet": "$91.52 \\pm 3.54$",
+    "kind": "mean",
+    "offsets": [
+      13514
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "second data column",
+    "value": "3.54",
+    "unit": "%",
+    "snippet": "$91.52 \\pm 3.54$",
+    "kind": "std",
+    "offsets": [
+      13514
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "third data column",
+    "value": "93.58",
+    "unit": "%",
+    "snippet": "$93.58 \\pm 1.93$",
+    "kind": "mean",
+    "offsets": [
+      13537
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "third data column",
+    "value": "1.93",
+    "unit": "%",
+    "snippet": "$93.58 \\pm 1.93$",
+    "kind": "std",
+    "offsets": [
+      13537
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Awake Baseline SpO₂ (%)",
+    "column": "p-value",
+    "value": "0.08 (NS)",
+    "unit": "",
+    "snippet": "0.08 (NS)",
+    "kind": "p",
+    "offsets": [
+      12829,
+      13560
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "first data column",
+    "value": "90.78",
+    "unit": "%",
+    "snippet": "$90.78 \\pm 4.12$",
+    "kind": "mean",
+    "offsets": [
+      13612
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "first data column",
+    "value": "4.12",
+    "unit": "%",
+    "snippet": "$90.78 \\pm 4.12$",
+    "kind": "std",
+    "offsets": [
+      13612
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "second data column",
+    "value": "90.50",
+    "unit": "%",
+    "snippet": "$90.50 \\pm 4.48$",
+    "kind": "mean",
+    "offsets": [
+      13635
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "second data column",
+    "value": "4.48",
+    "unit": "%",
+    "snippet": "$90.50 \\pm 4.48$",
+    "kind": "std",
+    "offsets": [
+      13635
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "third data column",
+    "value": "91.59",
+    "unit": "%",
+    "snippet": "$91.59 \\pm 2.88$",
+    "kind": "mean",
+    "offsets": [
+      13658
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "third data column",
+    "value": "2.88",
+    "unit": "%",
+    "snippet": "$91.59 \\pm 2.88$",
+    "kind": "std",
+    "offsets": [
+      13658
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean REM SpO₂ (%)",
+    "column": "p-value",
+    "value": "0.46 (NS)",
+    "unit": "",
+    "snippet": "0.46 (NS)",
+    "kind": "p",
+    "offsets": [
+      13681
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "first data column",
+    "value": "90.54",
+    "unit": "%",
+    "snippet": "$90.54 \\pm 4.20$",
+    "kind": "mean",
+    "offsets": [
+      13734
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "first data column",
+    "value": "4.20",
+    "unit": "%",
+    "snippet": "$90.54 \\pm 4.20$",
+    "kind": "std",
+    "offsets": [
+      13734
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "second data column",
+    "value": "90.44",
+    "unit": "%",
+    "snippet": "$90.44 \\pm 4.47$",
+    "kind": "mean",
+    "offsets": [
+      13757
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "second data column",
+    "value": "4.47",
+    "unit": "%",
+    "snippet": "$90.44 \\pm 4.47$",
+    "kind": "std",
+    "offsets": [
+      13757
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "third data column",
+    "value": "90.86",
+    "unit": "%",
+    "snippet": "$90.86 \\pm 3.39$",
+    "kind": "mean",
+    "offsets": [
+      13780
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Unspecified table",
+    "row": "Mean NREM SpO₂ (%)",
+    "column": "third data column",
+    "value": "3.39",
+    "unit": "%",
+    "snippet": "$90.86 \\pm 3.39$",
+    "kind": "std",
+    "offsets": [
+      13780
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Unidentified variable",
+    "column": "Unidentified group",
+    "value": "91.59",
+    "unit": "",
+    "snippet": "$<br> | $91.59 \\pm 2.88$<br> | 0.46 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13650
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Unidentified variable",
+    "column": "Unidentified group",
+    "value": "2.88",
+    "unit": "",
+    "snippet": "$<br> | $91.59 \\pm 2.88$<br> | 0.46 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13650
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Unidentified variable",
+    "column": "Unidentified comparison",
+    "value": "0.46 (NS)",
+    "unit": "",
+    "snippet": "$<br> | $91.59 \\pm 2.88$<br> | 0.46 (NS) |",
+    "kind": "p",
+    "offsets": [
+      13650
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 1",
+    "value": "90.54",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 1",
+    "value": "4.20",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 2",
+    "value": "90.44",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 2",
+    "value": "4.47",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 3",
+    "value": "90.86",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Group 3",
+    "value": "3.39",
+    "unit": "%",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Mean NREM SpO2",
+    "column": "Comparison",
+    "value": "0.78 (NS)",
+    "unit": "",
+    "snippet": "| **Mean NREM $\\text{SpO}_2$ (%)**<br> | $90.54 \\pm 4.20$<br> | $90.44 \\pm 4.47$<br> | $90.86 \\pm 3.39$<br> | 0.78 (NS) |",
+    "kind": "p",
+    "offsets": [
+      13693
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 1",
+    "value": "26.93",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 1",
+    "value": "26.20",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 2",
+    "value": "24.21",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 2",
+    "value": "23.74",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 3",
+    "value": "35.61",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "mean",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Group 3",
+    "value": "32.82",
+    "unit": "ODI/hr",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "std",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table",
+    "row": "Oxygen Desaturation Index (ODI/hr)",
+    "column": "Comparison",
+    "value": "0.22 (NS)",
+    "unit": "",
+    "snippet": "| **Oxygen Desaturation Index (ODI/hr)**<br> | $26.93 \\pm 26.20$<br> | $24.21 \\pm 23.74$<br> | $35.61 \\pm 32.82$<br> | 0.22 (NS) |",
+    "kind": "p",
+    "offsets": [
+      13815
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Arousal Index",
+    "column": "Females",
+    "value": "34.17",
+    "unit": "events/hr",
+    "snippet": "* **Arousal Index:** Females exhibited a significantly elevated Arousal Index compared to males ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$).",
+    "kind": "mean",
+    "offsets": [
+      13996
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Arousal Index",
+    "column": "Females",
+    "value": "22.33",
+    "unit": "events/hr",
+    "snippet": "* **Arousal Index:** Females exhibited a significantly elevated Arousal Index compared to males ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$).",
+    "kind": "std",
+    "offsets": [
+      13996
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Arousal Index",
+    "column": "Males",
+    "value": "14.41",
+    "unit": "events/hr",
+    "snippet": "* **Arousal Index:** Females exhibited a significantly elevated Arousal Index compared to males ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$).",
+    "kind": "mean",
+    "offsets": [
+      13996
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Arousal Index",
+    "column": "Males",
+    "value": "17.26",
+    "unit": "events/hr",
+    "snippet": "* **Arousal Index:** Females exhibited a significantly elevated Arousal Index compared to males ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$).",
+    "kind": "std",
+    "offsets": [
+      13996
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Arousal Index",
+    "column": "Females vs. males",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "* **Arousal Index:** Females exhibited a significantly elevated Arousal Index compared to males ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$).",
+    "kind": "p",
+    "offsets": [
+      13996
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "NREM Mixed Apneas",
+    "column": "Females",
+    "value": "26.30",
+    "unit": "events",
+    "snippet": "* **NREM Mixed Apneas:** Females presented with a markedly greater frequency of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$).",
+    "kind": "mean",
+    "offsets": [
+      14160
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "NREM Mixed Apneas",
+    "column": "Females",
+    "value": "31.63",
+    "unit": "events",
+    "snippet": "* **NREM Mixed Apneas:** Females presented with a markedly greater frequency of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$).",
+    "kind": "std",
+    "offsets": [
+      14160
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "NREM Mixed Apneas",
+    "column": "Males",
+    "value": "2.81",
+    "unit": "events",
+    "snippet": "* **NREM Mixed Apneas:** Females presented with a markedly greater frequency of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$).",
+    "kind": "mean",
+    "offsets": [
+      14160
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "NREM Mixed Apneas",
+    "column": "Males",
+    "value": "5.71",
+    "unit": "events",
+    "snippet": "* **NREM Mixed Apneas:** Females presented with a markedly greater frequency of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$).",
+    "kind": "std",
+    "offsets": [
+      14160
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "NREM Mixed Apneas",
+    "column": "Females vs. males",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "* **NREM Mixed Apneas:** Females presented with a markedly greater frequency of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      14160
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Total AHI",
+    "column": "Sexes",
+    "value": "1.11",
+    "unit": "",
+    "snippet": "* **Total AHI:** One-way ANOVA revealed no significant difference in Total AHI across sexes ($F = 1.11, df = 41, p",
+    "kind": "other",
+    "offsets": [
+      14335
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Key Findings from Sex-Stratified Comparisons",
+    "row": "Total AHI",
+    "column": "Degrees of freedom",
+    "value": "41",
+    "unit": "",
+    "snippet": "* **Total AHI:** One-way ANOVA revealed no significant difference in Total AHI across sexes ($F = 1.11, df = 41, p",
+    "kind": "other",
+    "offsets": [
+      14335
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "unspecified",
+    "column": "unspecified",
+    "value": "5.71",
+    "unit": "events",
+    "snippet": "\\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "std",
+    "offsets": [
+      14300,
+      21636
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "unspecified",
+    "column": "unspecified",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "\\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "p",
+    "offsets": [
+      14300,
+      21636
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Total AHI",
+    "column": "across sexes",
+    "value": "1.11",
+    "unit": "",
+    "snippet": "One-way ANOVA revealed no significant difference in Total AHI across sexes ($F = 1.11, df = 41, p = 0.297$).",
+    "kind": "other",
+    "offsets": [
+      14352
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Total AHI",
+    "column": "across sexes",
+    "value": "41",
+    "unit": "",
+    "snippet": "One-way ANOVA revealed no significant difference in Total AHI across sexes ($F = 1.11, df = 41, p = 0.297$).",
+    "kind": "other",
+    "offsets": [
+      14352
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Total AHI",
+    "column": "across sexes",
+    "value": "0.297",
+    "unit": "",
+    "snippet": "One-way ANOVA revealed no significant difference in Total AHI across sexes ($F = 1.11, df = 41, p = 0.297$).",
+    "kind": "p",
+    "offsets": [
+      14352
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "Obstructive Apnea Frequency",
+    "column": "REM vs. NREM sleep",
+    "value": "0.001",
+    "unit": "",
+    "snippet": "Highly significant difference between REM and NREM sleep ($p = 0.001$).",
+    "kind": "p",
+    "offsets": [
+      14620
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "Central Apnea Frequency",
+    "column": "REM vs. NREM sleep",
+    "value": "0.004",
+    "unit": "",
+    "snippet": "Significant difference between REM and NREM sleep ($p = 0.004$).",
+    "kind": "p",
+    "offsets": [
+      14725
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "Mixed Apnea Frequency",
+    "column": "REM vs. NREM sleep",
+    "value": "0.006",
+    "unit": "",
+    "snippet": "Significant differences between sleep states ($p = 0.006$ and $p = 0.001$, respectively).",
+    "kind": "p",
+    "offsets": [
+      14834
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "Hypopnea Frequency",
+    "column": "REM vs. NREM sleep",
+    "value": "0.001",
+    "unit": "",
+    "snippet": "Significant differences between sleep states ($p = 0.006$ and $p = 0.001$, respectively).",
+    "kind": "p",
+    "offsets": [
+      14834
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "REM-AHI",
+    "column": "REM",
+    "value": "59.92",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$) was elevated compared to NREM-AHI ($53.61 \\pm 33.72$), demonstrating that respiratory instability intensifies during REM e",
+    "kind": "mean",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "REM-AHI",
+    "column": "REM",
+    "value": "36.32",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$) was elevated compared to NREM-AHI ($53.61 \\pm 33.72$), demonstrating that respiratory instability intensifies during REM e",
+    "kind": "std",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "NREM-AHI",
+    "column": "NREM",
+    "value": "53.61",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$) was elevated compared to NREM-AHI ($53.61 \\pm 33.72$), demonstrating that respiratory instability intensifies during REM e",
+    "kind": "mean",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Comparison of REM vs. NREM Respiratory Events Across the Cohort",
+    "row": "NREM-AHI",
+    "column": "NREM",
+    "value": "33.72",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$) was elevated compared to NREM-AHI ($53.61 \\pm 33.72$), demonstrating that respiratory instability intensifies during REM e",
+    "kind": "std",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI",
+    "column": "REM",
+    "value": "59.92",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$)",
+    "kind": "mean",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI",
+    "column": "REM",
+    "value": "36.32",
+    "unit": "",
+    "snippet": "REM-AHI ($59.92 \\pm 36.32$)",
+    "kind": "std",
+    "offsets": [
+      14950
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "NREM-AHI",
+    "column": "NREM",
+    "value": "53.61",
+    "unit": "",
+    "snippet": "NREM-AHI ($53.61 \\pm 33.72$)",
+    "kind": "mean",
+    "offsets": [
+      15003
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "NREM-AHI",
+    "column": "NREM",
+    "value": "33.72",
+    "unit": "",
+    "snippet": "NREM-AHI ($53.61 \\pm 33.72$)",
+    "kind": "std",
+    "offsets": [
+      15003
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "ESS Score",
+    "column": "Male",
+    "value": "9.12",
+    "unit": "",
+    "snippet": "$9.12 \\pm 6.22$",
+    "kind": "mean",
+    "offsets": [
+      15403
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "ESS Score",
+    "column": "Male",
+    "value": "6.22",
+    "unit": "",
+    "snippet": "$9.12 \\pm 6.22$",
+    "kind": "std",
+    "offsets": [
+      15403
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "ESS Score",
+    "column": "Female",
+    "value": "12.20",
+    "unit": "",
+    "snippet": "$12.20 \\pm 3.88$",
+    "kind": "mean",
+    "offsets": [
+      15425
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "ESS Score",
+    "column": "Female",
+    "value": "3.88",
+    "unit": "",
+    "snippet": "$12.20 \\pm 3.88$",
+    "kind": "std",
+    "offsets": [
+      15425
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "Test Statistic",
+    "column": "ESS Score",
+    "value": "2.15",
+    "unit": "",
+    "snippet": "$F = 2.15, df = 1$",
+    "kind": "other",
+    "offsets": [
+      15448
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "degrees of freedom",
+    "column": "ESS Score",
+    "value": "1",
+    "unit": "",
+    "snippet": "$F = 2.15, df = 1$",
+    "kind": "other",
+    "offsets": [
+      15448
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 7",
+    "row": "ESS Score",
+    "column": "p-value",
+    "value": "0.150",
+    "unit": "",
+    "snippet": "0.150",
+    "kind": "p",
+    "offsets": [
+      15473
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Impact of Pathological Somnolence",
+    "row": "ESS cut-off",
+    "column": "ESS",
+    "value": "8",
+    "unit": "",
+    "snippet": "Setting the cut-off at $\\ge 8$",
+    "kind": "other",
+    "offsets": [
+      15546
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Impact of Pathological Somnolence",
+    "row": "Total AHI",
+    "column": "ESS ≥ 8",
+    "value": "-0.305",
+    "unit": "",
+    "snippet": "Total AHI ($r = -0.305, p = 0.138$)",
+    "kind": "r",
+    "offsets": [
+      15667
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Impact of Pathological Somnolence",
+    "row": "Total AHI",
+    "column": "ESS ≥ 8",
+    "value": "0.138",
+    "unit": "",
+    "snippet": "Total AHI ($r = -0.305, p = 0.138$)",
+    "kind": "p",
+    "offsets": [
+      15667
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Impact of Pathological Somnolence",
+    "row": "REM-AHI",
+    "column": "ESS ≥ 8",
+    "value": "0.269",
+    "unit": "",
+    "snippet": "REM-AHI ($p = 0.269$)",
+    "kind": "p",
+    "offsets": [
+      15704,
+      21076
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Impact of Pathological Somnolence",
+    "row": "NREM-AHI",
+    "column": "ESS ≥ 8",
+    "value": "0.53",
+    "unit": "",
+    "snippet": "NREM-AHI ($p = 0.53$)",
+    "kind": "p",
+    "offsets": [
+      15730,
+      21102
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "linear correlation with Total AHI",
+    "column": "Total AHI",
+    "value": "-0.305",
+    "unit": "",
+    "snippet": "id not exhibit a statistically significant linear correlation with Total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "r",
+    "offsets": [
+      15600
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "linear correlation with Total AHI",
+    "column": "Total AHI",
+    "value": "0.138",
+    "unit": "",
+    "snippet": "id not exhibit a statistically significant linear correlation with Total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      15600
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "linear correlation",
+    "column": "REM-AHI",
+    "value": "0.269",
+    "unit": "",
+    "snippet": "id not exhibit a statistically significant linear correlation with Total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      15600
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "linear correlation",
+    "column": "NREM-AHI",
+    "value": "0.53",
+    "unit": "",
+    "snippet": "id not exhibit a statistically significant linear correlation with Total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      15600
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. daytime sleepiness",
+    "column": "daytime sleepiness",
+    "value": "-0.27",
+    "unit": "",
+    "snippet": "While an inverse correlation was identified between Arousal Index and daytime sleepiness, it did not achieve statistical significance ($r = -0.27, p = 0.89$).",
+    "kind": "r",
+    "offsets": [
+      15791
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. daytime sleepiness",
+    "column": "daytime sleepiness",
+    "value": "0.89",
+    "unit": "",
+    "snippet": "While an inverse correlation was identified between Arousal Index and daytime sleepiness, it did not achieve statistical significance ($r = -0.27, p = 0.89$).",
+    "kind": "p",
+    "offsets": [
+      15791
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Arousal Index (r)",
+    "column": "REM-AHI",
+    "value": "0.271",
+    "unit": "",
+    "snippet": "| **Arousal Index ($r$)**<br> | $0.271$<br> | **$0.366$**<br> | **$0.358$**<br> |",
+    "kind": "r",
+    "offsets": [
+      16201
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Arousal Index (r)",
+    "column": "NREM-AHI",
+    "value": "0.366",
+    "unit": "",
+    "snippet": "| **Arousal Index ($r$)**<br> | $0.271$<br> | **$0.366$**<br> | **$0.358$**<br> |",
+    "kind": "r",
+    "offsets": [
+      16201
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Arousal Index (r)",
+    "column": "Total AHI",
+    "value": "0.358",
+    "unit": "",
+    "snippet": "| **Arousal Index ($r$)**<br> | $0.271$<br> | **$0.366$**<br> | **$0.358$**<br> |",
+    "kind": "r",
+    "offsets": [
+      16201
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Statistical Significance (p)",
+    "column": "REM-AHI",
+    "value": "0.080",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Statistical Significance (p)",
+    "column": "NREM-AHI",
+    "value": "0.017",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 8",
+    "row": "Statistical Significance (p)",
+    "column": "Total AHI",
+    "value": "0.020",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "preceding table (title not shown)",
+    "row": "unknown",
+    "column": "unknown",
+    "value": "0.366",
+    "unit": "",
+    "snippet": "0.366$**<br> | **$0.358$**<br> |",
+    "kind": "other",
+    "offsets": [
+      16250
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "preceding table (title not shown)",
+    "row": "unknown",
+    "column": "unknown",
+    "value": "0.358",
+    "unit": "",
+    "snippet": "0.366$**<br> | **$0.358$**<br> |",
+    "kind": "other",
+    "offsets": [
+      16250
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "preceding table (title not shown)",
+    "row": "Statistical Significance (p)",
+    "column": "unknown",
+    "value": "0.080",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "preceding table (title not shown)",
+    "row": "Statistical Significance (p)",
+    "column": "unknown",
+    "value": "0.017",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "preceding table (title not shown)",
+    "row": "Statistical Significance (p)",
+    "column": "unknown",
+    "value": "0.020",
+    "unit": "",
+    "snippet": "| **Statistical Significance ($p$)**<br> | $0.080$<br> | **$0.017$**<br> | **$0.020$**<br> |",
+    "kind": "p",
+    "offsets": [
+      16283
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. NREM-AHI",
+    "column": "correlation",
+    "value": "0.366",
+    "unit": "",
+    "snippet": "The Arousal Index demonstrated a statistically significant positive correlation with both NREM-AHI ($r = 0.366, p = 0.017$) and Total AHI ($r = 0.358, p = 0.020$).",
+    "kind": "r",
+    "offsets": [
+      16377
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. NREM-AHI",
+    "column": "p-value",
+    "value": "0.017",
+    "unit": "",
+    "snippet": "The Arousal Index demonstrated a statistically significant positive correlation with both NREM-AHI ($r = 0.366, p = 0.017$) and Total AHI ($r = 0.358, p = 0.020$).",
+    "kind": "p",
+    "offsets": [
+      16377
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. Total AHI",
+    "column": "correlation",
+    "value": "0.358",
+    "unit": "",
+    "snippet": "The Arousal Index demonstrated a statistically significant positive correlation with both NREM-AHI ($r = 0.366, p = 0.017$) and Total AHI ($r = 0.358, p = 0.020$).",
+    "kind": "r",
+    "offsets": [
+      16377
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index vs. Total AHI",
+    "column": "p-value",
+    "value": "0.020",
+    "unit": "",
+    "snippet": "The Arousal Index demonstrated a statistically significant positive correlation with both NREM-AHI ($r = 0.366, p = 0.017$) and Total AHI ($r = 0.358, p = 0.020$).",
+    "kind": "p",
+    "offsets": [
+      16377
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Total AHI vs. PLMS Index",
+    "column": "correlation",
+    "value": "-0.046",
+    "unit": "",
+    "snippet": "The correlation between Total AHI and PLMS Index was non-significant ($r = -0.046, p = 0.773$).",
+    "kind": "r",
+    "offsets": [
+      16541
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Total AHI vs. PLMS Index",
+    "column": "p-value",
+    "value": "0.773",
+    "unit": "",
+    "snippet": "The correlation between Total AHI and PLMS Index was non-significant ($r = -0.046, p = 0.773$).",
+    "kind": "p",
+    "offsets": [
+      16541
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 9",
+    "row": "Total AHI vs. ODI",
+    "column": "Pearson Correlation (r)",
+    "value": "0.570",
+    "unit": "",
+    "snippet": "| **Total AHI vs. ODI**<br> | **$0.570$**<br> | **$0.0001$**<br> | Highly Significant",
+    "kind": "r",
+    "offsets": [
+      16835
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 9",
+    "row": "Total AHI vs. ODI",
+    "column": "p-value",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "| **Total AHI vs. ODI**<br> | **$0.570$**<br> | **$0.0001$**<br> | Highly Significant",
+    "kind": "p",
+    "offsets": [
+      16835
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 9",
+    "row": "Total AHI vs. REM Mean SpO₂",
+    "column": "Pearson Correlation (r)",
+    "value": "-0.358",
+    "unit": "",
+    "snippet": "| **Total AHI vs. REM Mean $\\text{SpO}_2$**<br> | **$-0.358$**<br> | **$0.025$**<br> | Statistically Significant",
+    "kind": "r",
+    "offsets": [
+      16925
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 9",
+    "row": "Total AHI vs. REM Mean SpO₂",
+    "column": "p-value",
+    "value": "0.025",
+    "unit": "",
+    "snippet": "| **Total AHI vs. REM Mean $\\text{SpO}_2$**<br> | **$-0.358$**<br> | **$0.025$**<br> | Statistically Significant",
+    "kind": "p",
+    "offsets": [
+      16925
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "Total AHI vs. REM Mean SpO₂",
+    "column": "correlation",
+    "value": "-0.358",
+    "unit": "",
+    "snippet": "**Total AHI vs. REM Mean $\\text{SpO}_2$**<br> | **$-0.358$**<br> | **$0.025$**<br> | Statistically Significant",
+    "kind": "r",
+    "offsets": [
+      16927
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "Total AHI vs. REM Mean SpO₂",
+    "column": "p-value",
+    "value": "0.025",
+    "unit": "",
+    "snippet": "**Total AHI vs. REM Mean $\\text{SpO}_2$**<br> | **$-0.358$**<br> | **$0.025$**<br> | Statistically Significant",
+    "kind": "p",
+    "offsets": [
+      16927
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "Total AHI vs. NREM Mean SpO₂",
+    "column": "correlation",
+    "value": "-0.271",
+    "unit": "",
+    "snippet": "**Total AHI vs. NREM Mean $\\text{SpO}_2$**<br> | $-0.271$<br> | $0.083$<br> | Non-Significant Trend",
+    "kind": "r",
+    "offsets": [
+      17044
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "Total AHI vs. NREM Mean SpO₂",
+    "column": "p-value",
+    "value": "0.083",
+    "unit": "",
+    "snippet": "**Total AHI vs. NREM Mean $\\text{SpO}_2$**<br> | $-0.271$<br> | $0.083$<br> | Non-Significant Trend",
+    "kind": "p",
+    "offsets": [
+      17044
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "ODI vs. REM Mean SpO₂",
+    "column": "correlation",
+    "value": "-0.123",
+    "unit": "",
+    "snippet": "**ODI vs. REM Mean $\\text{SpO}_2$**<br> | $-0.123$<br> | $0.457$<br> | Non-Significant",
+    "kind": "r",
+    "offsets": [
+      17150
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "ODI vs. REM Mean SpO₂",
+    "column": "p-value",
+    "value": "0.457",
+    "unit": "",
+    "snippet": "**ODI vs. REM Mean $\\text{SpO}_2$**<br> | $-0.123$<br> | $0.457$<br> | Non-Significant",
+    "kind": "p",
+    "offsets": [
+      17150
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "ODI vs. NREM Mean SpO₂",
+    "column": "correlation",
+    "value": "-0.057",
+    "unit": "",
+    "snippet": "**ODI vs. NREM Mean $\\text{SpO}_2$**<br> | $-0.057$<br> | $0.719$<br> | Non-Significant",
+    "kind": "r",
+    "offsets": [
+      17243
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Correlation table",
+    "row": "ODI vs. NREM Mean SpO₂",
+    "column": "p-value",
+    "value": "0.719",
+    "unit": "",
+    "snippet": "**ODI vs. NREM Mean $\\text{SpO}_2$**<br> | $-0.057$<br> | $0.719$<br> | Non-Significant",
+    "kind": "p",
+    "offsets": [
+      17243
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Mild OSA",
+    "column": "percentage",
+    "value": "7.14%",
+    "unit": "%",
+    "snippet": "* **Mild OSA:** $7.14\\%$ ($n = 3$)",
+    "kind": "other",
+    "offsets": [
+      17469
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Mild OSA",
+    "column": "count",
+    "value": "3",
+    "unit": "",
+    "snippet": "* **Mild OSA:** $7.14\\%$ ($n = 3$)",
+    "kind": "count",
+    "offsets": [
+      17469
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Moderate OSA",
+    "column": "percentage",
+    "value": "30.95%",
+    "unit": "%",
+    "snippet": "* **Moderate OSA:** $30.95\\%$ ($n = 13$)",
+    "kind": "other",
+    "offsets": [
+      17506
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Moderate OSA",
+    "column": "count",
+    "value": "13",
+    "unit": "",
+    "snippet": "* **Moderate OSA:** $30.95\\%$ ($n = 13$)",
+    "kind": "count",
+    "offsets": [
+      17506
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Severe OSA",
+    "column": "percentage",
+    "value": "61.90%",
+    "unit": "%",
+    "snippet": "* **Severe OSA:** $61.90\\%$ ($n = 26$)",
+    "kind": "other",
+    "offsets": [
+      17549
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Severe OSA",
+    "column": "count",
+    "value": "26",
+    "unit": "",
+    "snippet": "* **Severe OSA:** $61.90\\%$ ($n = 26$)",
+    "kind": "count",
+    "offsets": [
+      17549
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Diagnostic severity vs. objective AHI values",
+    "column": "correlation",
+    "value": "0.73",
+    "unit": "",
+    "snippet": "Diagnostic severity strongly correlated with higher objective AHI values ($r = 0.73, p = 0.0001$).",
+    "kind": "r",
+    "offsets": [
+      17591
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Stratification and Obesity Subgroup Analysis",
+    "row": "Diagnostic severity vs. objective AHI values",
+    "column": "p-value",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Diagnostic severity strongly correlated with higher objective AHI values ($r = 0.73, p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      17591
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "severe OSA",
+    "column": "",
+    "value": "61.90%",
+    "unit": "%",
+    "snippet": "**Severe OSA:** $61.90\\%$ ($n = 26$)",
+    "kind": "other",
+    "offsets": [
+      17551
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "severe OSA",
+    "column": "count",
+    "value": "26",
+    "unit": "",
+    "snippet": "**Severe OSA:** $61.90\\%$ ($n = 26$)",
+    "kind": "count",
+    "offsets": [
+      17551
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "diagnostic severity and objective AHI values",
+    "column": "",
+    "value": "0.73",
+    "unit": "",
+    "snippet": "Diagnostic severity strongly correlated with higher objective AHI values ($r = 0.73, p = 0.0001$).",
+    "kind": "r",
+    "offsets": [
+      17591
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "diagnostic severity and objective AHI values",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Diagnostic severity strongly correlated with higher objective AHI values ($r = 0.73, p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      17591
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "REM-AHI",
+    "column": "Mean",
+    "value": "66.22",
+    "unit": "events/hr",
+    "snippet": "| **REM-AHI**<br> | $66.22 \\pm 43.66$<br> | $7.89$<br> | $20$<br> | **$0.0001$**<br> |",
+    "kind": "mean",
+    "offsets": [
+      18021
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "REM-AHI",
+    "column": "SD",
+    "value": "43.66",
+    "unit": "events/hr",
+    "snippet": "| **REM-AHI**<br> | $66.22 \\pm 43.66$<br> | $7.89$<br> | $20$<br> | **$0.0001$**<br> |",
+    "kind": "std",
+    "offsets": [
+      18021
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "REM-AHI",
+    "column": "t-statistic",
+    "value": "7.89",
+    "unit": "",
+    "snippet": "| **REM-AHI**<br> | $66.22 \\pm 43.66$<br> | $7.89$<br> | $20$<br> | **$0.0001$**<br> |",
+    "kind": "other",
+    "offsets": [
+      18021
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "REM-AHI",
+    "column": "Degrees of Freedom (df)",
+    "value": "20",
+    "unit": "",
+    "snippet": "| **REM-AHI**<br> | $66.22 \\pm 43.66$<br> | $7.89$<br> | $20$<br> | **$0.0001$**<br> |",
+    "kind": "other",
+    "offsets": [
+      18021
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "REM-AHI",
+    "column": "p-value",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "| **REM-AHI**<br> | $66.22 \\pm 43.66$<br> | $7.89$<br> | $20$<br> | **$0.0001$**<br> |",
+    "kind": "p",
+    "offsets": [
+      18021
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "NREM-AHI",
+    "column": "Mean",
+    "value": "64.26",
+    "unit": "events/hr",
+    "snippet": "| **NREM-AHI**<br> | $64.26 \\pm 37.29$<br> | — | — | — |",
+    "kind": "mean",
+    "offsets": [
+      18108
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 10",
+    "row": "NREM-AHI",
+    "column": "SD",
+    "value": "37.29",
+    "unit": "events/hr",
+    "snippet": "| **NREM-AHI**<br> | $64.26 \\pm 37.29$<br> | — | — | — |",
+    "kind": "std",
+    "offsets": [
+      18108
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI elevation over NREM-AHI",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "In the obese cohort, stage-dependent AHI was elevated across both states, with REM-AHI maintaining a statistically significant elevation over NREM-AHI ($p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      18166
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI versus NREM-AHI",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "REM-AHI maintaining a statistically significant elevation over NREM-AHI ($p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      18245
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "total AHI and ODI",
+    "column": "",
+    "value": "0.55",
+    "unit": "",
+    "snippet": "total AHI and ODI maintained a strong direct correlation ($r = 0.55, p = 0.009$).",
+    "kind": "r",
+    "offsets": [
+      18346
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "total AHI and ODI",
+    "column": "",
+    "value": "0.009",
+    "unit": "",
+    "snippet": "total AHI and ODI maintained a strong direct correlation ($r = 0.55, p = 0.009$).",
+    "kind": "p",
+    "offsets": [
+      18346
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N1 Stage",
+    "column": "Mean Percentage",
+    "value": "11.38%",
+    "unit": "%",
+    "snippet": "| **N1 Stage**<br> | $11.38\\%$<br> | $5.01$<br> |",
+    "kind": "mean",
+    "offsets": [
+      18607
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N1 Stage",
+    "column": "Standard Deviation",
+    "value": "5.01",
+    "unit": "%",
+    "snippet": "| **N1 Stage**<br> | $11.38\\%$<br> | $5.01$<br> |",
+    "kind": "std",
+    "offsets": [
+      18607
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N2 Stage",
+    "column": "Mean Percentage",
+    "value": "53.98%",
+    "unit": "%",
+    "snippet": "| **N2 Stage**<br> | $53.98\\%$<br> | $9.47$<br> |",
+    "kind": "mean",
+    "offsets": [
+      18657
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N2 Stage",
+    "column": "Standard Deviation",
+    "value": "9.47",
+    "unit": "%",
+    "snippet": "| **N2 Stage**<br> | $53.98\\%$<br> | $9.47$<br> |",
+    "kind": "std",
+    "offsets": [
+      18657
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N3 Stage (Slow-Wave)",
+    "column": "Mean Percentage",
+    "value": "5.77%",
+    "unit": "%",
+    "snippet": "| **N3 Stage (Slow-Wave)**<br> | $5.77\\%$<br> | $5.25$<br> |",
+    "kind": "mean",
+    "offsets": [
+      18707
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "N3 Stage (Slow-Wave)",
+    "column": "Standard Deviation",
+    "value": "5.25",
+    "unit": "%",
+    "snippet": "| **N3 Stage (Slow-Wave)**<br> | $5.77\\%$<br> | $5.25$<br> |",
+    "kind": "std",
+    "offsets": [
+      18707
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "REM Sleep",
+    "column": "Mean Percentage",
+    "value": "9.88%",
+    "unit": "%",
+    "snippet": "| **REM Sleep**<br> | $9.88\\%$<br> | $6.47$<br> |",
+    "kind": "mean",
+    "offsets": [
+      18768
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "REM Sleep",
+    "column": "Standard Deviation",
+    "value": "6.47",
+    "unit": "%",
+    "snippet": "| **REM Sleep**<br> | $9.88\\%$<br> | $6.47$<br> |",
+    "kind": "std",
+    "offsets": [
+      18768
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Table 11",
+    "row": "Obese subgroup BMI threshold",
+    "column": "",
+    "value": "30 kg/m^2",
+    "unit": "kg/m^2",
+    "snippet": "**Table 11: Sleep Stage Distribution in the Obese Subgroup ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$)**",
+    "kind": "other",
+    "offsets": [
+      18429
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "habitual snoring",
+    "column": "patients",
+    "value": "90.5%",
+    "unit": "%",
+    "snippet": "Habitual snoring (90.5%) and witnessed nocturnal choking/apnea (69.0%) were the most prevalent presenting complaints.",
+    "kind": "other",
+    "offsets": [
+      19099
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "witnessed nocturnal choking/apnea",
+    "column": "patients",
+    "value": "69.0%",
+    "unit": "%",
+    "snippet": "Habitual snoring (90.5%) and witnessed nocturnal choking/apnea (69.0%) were the most prevalent presenting complaints.",
+    "kind": "other",
+    "offsets": [
+      19099
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep of TST",
+    "column": "entire study cohort",
+    "value": "11.09%",
+    "unit": "%",
+    "snippet": "A key neurophysiological observation was the marked suppression of REM sleep across the entire study cohort ($11.09\\%$ of TST) relative to established physiological reference ranges ($20\\% - 25\\%$).",
+    "kind": "other",
+    "offsets": [
+      19433
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep physiological reference range, lower bound",
+    "column": "reference",
+    "value": "20%",
+    "unit": "%",
+    "snippet": "A key neurophysiological observation was the marked suppression of REM sleep across the entire study cohort ($11.09\\%$ of TST) relative to established physiological reference ranges ($20\\% - 25\\%$).",
+    "kind": "other",
+    "offsets": [
+      19433
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep physiological reference range, upper bound",
+    "column": "reference",
+    "value": "25%",
+    "unit": "%",
+    "snippet": "A key neurophysiological observation was the marked suppression of REM sleep across the entire study cohort ($11.09\\%$ of TST) relative to established physiological reference ranges ($20\\% - 25\\%$).",
+    "kind": "other",
+    "offsets": [
+      19433
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Text",
+    "row": "Apnea-Hypopnea Index",
+    "column": "REM sleep",
+    "value": "59.92",
+    "unit": "events/hr",
+    "snippet": "Despite REM sleep occupying a limited fraction of total sleep time, the **Apnea-Hypopnea Index was significantly elevated during REM compared to NREM sleep ($59.92 \\pm 36.32$ vs. $53.61 \\pm 33.72$ events/hr, $p = 0.001$)**.",
+    "kind": "mean",
+    "offsets": [
+      19851
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Text",
+    "row": "Apnea-Hypopnea Index",
+    "column": "REM sleep",
+    "value": "36.32",
+    "unit": "events/hr",
+    "snippet": "Despite REM sleep occupying a limited fraction of total sleep time, the **Apnea-Hypopnea Index was significantly elevated during REM compared to NREM sleep ($59.92 \\pm 36.32$ vs. $53.61 \\pm 33.72$ events/hr, $p = 0.001$)**.",
+    "kind": "std",
+    "offsets": [
+      19851
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Text",
+    "row": "Apnea-Hypopnea Index",
+    "column": "NREM sleep",
+    "value": "53.61",
+    "unit": "events/hr",
+    "snippet": "Despite REM sleep occupying a limited fraction of total sleep time, the **Apnea-Hypopnea Index was significantly elevated during REM compared to NREM sleep ($59.92 \\pm 36.32$ vs. $53.61 \\pm 33.72$ events/hr, $p = 0.001$)**.",
+    "kind": "mean",
+    "offsets": [
+      19851
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Text",
+    "row": "Apnea-Hypopnea Index",
+    "column": "NREM sleep",
+    "value": "33.72",
+    "unit": "events/hr",
+    "snippet": "Despite REM sleep occupying a limited fraction of total sleep time, the **Apnea-Hypopnea Index was significantly elevated during REM compared to NREM sleep ($59.92 \\pm 36.32$ vs. $53.61 \\pm 33.72$ events/hr, $p = 0.001$)**.",
+    "kind": "std",
+    "offsets": [
+      19851
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Text",
+    "row": "Apnea-Hypopnea Index comparison",
+    "column": "REM vs. NREM sleep",
+    "value": "0.001",
+    "unit": "",
+    "snippet": "Despite REM sleep occupying a limited fraction of total sleep time, the **Apnea-Hypopnea Index was significantly elevated during REM compared to NREM sleep ($59.92 \\pm 36.32$ vs. $53.61 \\pm 33.72$ events/hr, $p = 0.001$)**.",
+    "kind": "p",
+    "offsets": [
+      19851
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between Epworth Sleepiness Scale and total AHI",
+    "column": "total AHI",
+    "value": "-0.305",
+    "unit": "",
+    "snippet": "In our cohort, subjective daytime sleepiness quantified by the Epworth Sleepiness Scale did not exhibit a linear correlation with total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "r",
+    "offsets": [
+      20909
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between Epworth Sleepiness Scale and total AHI",
+    "column": "total AHI",
+    "value": "0.138",
+    "unit": "",
+    "snippet": "In our cohort, subjective daytime sleepiness quantified by the Epworth Sleepiness Scale did not exhibit a linear correlation with total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      20909
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between Epworth Sleepiness Scale and REM-AHI",
+    "column": "REM-AHI",
+    "value": "0.269",
+    "unit": "",
+    "snippet": "In our cohort, subjective daytime sleepiness quantified by the Epworth Sleepiness Scale did not exhibit a linear correlation with total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      20909
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation between Epworth Sleepiness Scale and NREM-AHI",
+    "column": "NREM-AHI",
+    "value": "0.53",
+    "unit": "",
+    "snippet": "In our cohort, subjective daytime sleepiness quantified by the Epworth Sleepiness Scale did not exhibit a linear correlation with total AHI ($r = -0.305, p = 0.138$), REM-AHI ($p = 0.269$), or NREM-AHI ($p = 0.53$).",
+    "kind": "p",
+    "offsets": [
+      20909
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "difference in total AHI",
+    "column": "males and females",
+    "value": "0.297",
+    "unit": "",
+    "snippet": "When assessing sex-stratified metrics, total AHI did not differ significantly between males and females ($p = 0.297$).",
+    "kind": "p",
+    "offsets": [
+      21300
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "females",
+    "value": "34.17",
+    "unit": "events/hr",
+    "snippet": "However, females exhibited a significantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$) and a higher incidence of mixed apneas during NREM",
+    "kind": "mean",
+    "offsets": [
+      21419
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "females",
+    "value": "22.33",
+    "unit": "events/hr",
+    "snippet": "However, females exhibited a significantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$) and a higher incidence of mixed apneas during NREM",
+    "kind": "std",
+    "offsets": [
+      21419
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "males",
+    "value": "14.41",
+    "unit": "events/hr",
+    "snippet": "However, females exhibited a significantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$) and a higher incidence of mixed apneas during NREM",
+    "kind": "mean",
+    "offsets": [
+      21419
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "males",
+    "value": "17.26",
+    "unit": "events/hr",
+    "snippet": "However, females exhibited a significantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$) and a higher incidence of mixed apneas during NREM",
+    "kind": "std",
+    "offsets": [
+      21419
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "difference in Arousal Index",
+    "column": "females and males",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "However, females exhibited a significantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$) and a higher incidence of mixed apneas during NREM",
+    "kind": "p",
+    "offsets": [
+      21419
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "first group",
+    "value": "34.17",
+    "unit": "events/hr",
+    "snippet": "gnificantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$)",
+    "kind": "mean",
+    "offsets": [
+      21450
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "first group",
+    "value": "22.33",
+    "unit": "events/hr",
+    "snippet": "gnificantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$)",
+    "kind": "std",
+    "offsets": [
+      21450
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "second group",
+    "value": "14.41",
+    "unit": "events/hr",
+    "snippet": "gnificantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$)",
+    "kind": "mean",
+    "offsets": [
+      21450
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "second group",
+    "value": "17.26",
+    "unit": "events/hr",
+    "snippet": "gnificantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$)",
+    "kind": "std",
+    "offsets": [
+      21450
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "comparison",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "gnificantly elevated Arousal Index ($34.17 \\pm 22.33$ vs. $14.41 \\pm 17.26$ events/hr, $p = 0.005$)",
+    "kind": "p",
+    "offsets": [
+      21450
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Mixed apneas during NREM sleep",
+    "column": "first group",
+    "value": "26.30",
+    "unit": "events",
+    "snippet": "a higher incidence of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "mean",
+    "offsets": [
+      21554
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Mixed apneas during NREM sleep",
+    "column": "first group",
+    "value": "31.63",
+    "unit": "events",
+    "snippet": "a higher incidence of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "std",
+    "offsets": [
+      21554
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Mixed apneas during NREM sleep",
+    "column": "second group",
+    "value": "2.81",
+    "unit": "events",
+    "snippet": "a higher incidence of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "mean",
+    "offsets": [
+      21554
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Mixed apneas during NREM sleep",
+    "column": "second group",
+    "value": "5.71",
+    "unit": "events",
+    "snippet": "a higher incidence of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "std",
+    "offsets": [
+      21554
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Mixed apneas during NREM sleep",
+    "column": "comparison",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "a higher incidence of mixed apneas during NREM sleep ($26.30 \\pm 31.63$ vs. $2.81 \\pm 5.71$ events, $p = 0.0001$)",
+    "kind": "p",
+    "offsets": [
+      21554
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Sleep latency",
+    "column": "males",
+    "value": "longer",
+    "unit": "",
+    "snippet": "While Zhang et al. observed longer sleep latency and worse sleep efficiency in females, our data identified slightly longer latencies in males, although desaturation levels between sexes remained comparable.",
+    "kind": "other",
+    "offsets": [
+      21669
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "ODI and total AHI",
+    "column": "correlation",
+    "value": "0.570",
+    "unit": "",
+    "snippet": "Finally, the Oxygen Desaturation Index (ODI) demonstrated a robust, statistically significant positive correlation with total AHI ($r = 0.570, p = 0.0001$)",
+    "kind": "r",
+    "offsets": [
+      21878
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "ODI and total AHI",
+    "column": "correlation",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Finally, the Oxygen Desaturation Index (ODI) demonstrated a robust, statistically significant positive correlation with total AHI ($r = 0.570, p = 0.0001$)",
+    "kind": "p",
+    "offsets": [
+      21878
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Desaturations during REM sleep",
+    "column": "correlation",
+    "value": "-0.358",
+    "unit": "",
+    "snippet": "with desaturations exhibiting greater severity during REM sleep ($r = -0.358, p = 0.025$).",
+    "kind": "r",
+    "offsets": [
+      22035
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Desaturations during REM sleep",
+    "column": "correlation",
+    "value": "0.025",
+    "unit": "",
+    "snippet": "with desaturations exhibiting greater severity during REM sleep ($r = -0.358, p = 0.025$).",
+    "kind": "p",
+    "offsets": [
+      22035
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "BMI threshold for obesity",
+    "column": "obesity criterion",
+    "value": "30",
+    "unit": "kg/m^2",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory",
+    "kind": "other",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep in patients with obesity",
+    "column": "obesity",
+    "value": "9.88",
+    "unit": "%",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory",
+    "kind": "other",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "correlation coefficient",
+    "column": "",
+    "value": "-0.358",
+    "unit": "",
+    "snippet": "$r = -0.358, p = 0.025$).",
+    "kind": "r",
+    "offsets": [
+      22100
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "p-value",
+    "column": "",
+    "value": "0.025",
+    "unit": "",
+    "snippet": "$r = -0.358, p = 0.025$).",
+    "kind": "p",
+    "offsets": [
+      22100
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "BMI threshold",
+    "column": "patients with obesity",
+    "value": "30",
+    "unit": "kg/m²",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory events were magnified (REM-AHI $= 66.22 \\pm 43.66$, $p = 0.0001$), emphasizing that obesity and REM sleep atonia compound mechanical pharyngeal collapsibility.",
+    "kind": "other",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM sleep",
+    "column": "patients with obesity",
+    "value": "9.88",
+    "unit": "%",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory events were magnified (REM-AHI $= 66.22 \\pm 43.66$, $p = 0.0001$), emphasizing that obesity and REM sleep atonia compound mechanical pharyngeal collapsibility.",
+    "kind": "other",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI",
+    "column": "patients with obesity",
+    "value": "66.22",
+    "unit": "",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory events were magnified (REM-AHI $= 66.22 \\pm 43.66$, $p = 0.0001$), emphasizing that obesity and REM sleep atonia compound mechanical pharyngeal collapsibility.",
+    "kind": "mean",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "REM-AHI",
+    "column": "patients with obesity",
+    "value": "43.66",
+    "unit": "",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory events were magnified (REM-AHI $= 66.22 \\pm 43.66$, $p = 0.0001$), emphasizing that obesity and REM sleep atonia compound mechanical pharyngeal collapsibility.",
+    "kind": "std",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "p-value",
+    "column": "REM-AHI in patients with obesity",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "In patients with obesity ($\\text{BMI} \\ge 30\\ \\text{kg/m}^2$), REM sleep was further suppressed ($9.88\\%$), and respiratory events were magnified (REM-AHI $= 66.22 \\pm 43.66$, $p = 0.0001$), emphasizing that obesity and REM sleep atonia compound mechanical pharyngeal collapsibility.",
+    "kind": "p",
+    "offsets": [
+      22126
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Conclusions",
+    "row": "p-value",
+    "column": "REM versus NREM AHI",
+    "value": "0.001",
+    "unit": "",
+    "snippet": "The Apnea-Hypopnea Index is significantly higher during REM sleep compared to NREM sleep ($p = 0.001$), confirming that REM atonia substantially exacerbates pharyngeal collapse.",
+    "kind": "p",
+    "offsets": [
+      22465
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Conclusions",
+    "row": "p-value",
+    "column": "Arousal Index, females",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "Overall AHI did not differ significantly across sex; however, females demonstrated a significantly higher Arousal Index ($p = 0.005$) and increased NREM mixed apneas ($p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      22675
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Conclusions",
+    "row": "p-value",
+    "column": "NREM mixed apneas, females",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Overall AHI did not differ significantly across sex; however, females demonstrated a significantly higher Arousal Index ($p = 0.005$) and increased NREM mixed apneas ($p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      22675
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "Arousal Index",
+    "column": "",
+    "value": "0.005",
+    "unit": "",
+    "snippet": "strated a significantly higher Arousal Index ($p = 0.005$)",
+    "kind": "p",
+    "offsets": [
+      22750
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Results",
+    "row": "NREM mixed apneas",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "increased NREM mixed apneas ($p = 0.0001$).",
+    "kind": "p",
+    "offsets": [
+      22813
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Desaturation Burden",
+    "row": "ODI and overall AHI",
+    "column": "",
+    "value": "0.570",
+    "unit": "",
+    "snippet": "The Oxygen Desaturation Index (ODI) directly and strongly correlates with overall AHI ($r = 0.570, p = 0.0001$)",
+    "kind": "r",
+    "offsets": [
+      22887
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Desaturation Burden",
+    "row": "ODI and overall AHI",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "The Oxygen Desaturation Index (ODI) directly and strongly correlates with overall AHI ($r = 0.570, p = 0.0001$)",
+    "kind": "p",
+    "offsets": [
+      22887
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Concordance",
+    "row": "Clinical disease severity classification and measured AHI",
+    "column": "",
+    "value": "0.73",
+    "unit": "",
+    "snippet": "Clinical disease severity classification corresponds directly with higher measured AHI values ($r = 0.73, p = 0.0001$)",
+    "kind": "r",
+    "offsets": [
+      23097
+    ],
+    "status": "validated",
+    "paper": "paper"
+  },
+  {
+    "table": "Diagnostic Concordance",
+    "row": "Clinical disease severity classification and measured AHI",
+    "column": "",
+    "value": "0.0001",
+    "unit": "",
+    "snippet": "Clinical disease severity classification corresponds directly with higher measured AHI values ($r = 0.73, p = 0.0001$)",
+    "kind": "p",
+    "offsets": [
+      23097
+    ],
+    "status": "validated",
+    "paper": "paper"
+  }
+]
